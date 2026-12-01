@@ -5,6 +5,22 @@ The student-facing release notes are also shown in the app, on the methodology p
 
 ## Unreleased
 
+- **New home page.** The home is now subject-first: a short hero (headline, search, entry year, a row of
+  example searches), a grid of subject tiles, one verbatim requirement with its source, and one strip for the
+  three record states. Each tile has the subject's accent bar, its course and university counts, and specialism
+  chips only where a subject has several (so Medicine or Dentistry are a single tile, not a one-row column). Removed
+  as redundant: the three "how it works" steps (the methodology page covers them), the per-university coverage bars
+  (the coverage table stays, collapsed), the hero figures (the record-state strip carries them) and the shortlist
+  and compare cards (the header has both). Tiles and chips are counted by the same filter as the search page.
+- **No more "Physics & Engineering" framing.** The header subtitle is "UK Entry Requirements", the page title and
+  social preview say "UK Degree Entry Requirements", and the descriptions, universities page, search examples and
+  placeholder no longer assume two subjects. Past release notes keep their original wording.
+- **Importer fix.** The CSV/JSON importer rejected every subject except physics and engineering, and every award
+  type except the original eight, so a Medicine, Dentistry or Veterinary record could not be imported. Its
+  vocabularies now come from the taxonomy (and it accepts the `ucat` test). The Admin editor's subject list is
+  also built from the taxonomy.
+- **Universities page** shows a count for every subject a university teaches, not just Physics and Engineering.
+
 - **Subject colour accents.** Each subject area has its own accent colour (`--cat-physics`,
   `--cat-engineering`, and `--cat-medicine` reserved for the medicine catalogue) in `tokens.css`. It appears
   on course rows as a thin bar down the row's left edge, at 40% opacity at rest and full strength while the row

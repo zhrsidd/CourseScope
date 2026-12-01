@@ -2,20 +2,26 @@ import { useMemo, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { EntryYearSwitch } from '@/components/EntryYearSwitch';
 import { Collapse } from '@/components/ui/Collapse';
-import { IconChevron, IconCompare, IconHeart, IconSearch } from '@/components/ui/icons';
+import { IconChevron, IconSearch } from '@/components/ui/icons';
 import { SUBCATEGORIES, SUBJECT_CATEGORIES, VERIFICATION_LABEL } from '@/data/taxonomy';
 import { applyFilters, defaultFilters } from '@/lib/filters';
 import { formatDate, typicalOfferLabel } from '@/lib/format';
 import { usePageTitle } from '@/lib/page-title';
 import { SEARCH_EXAMPLES, parseQuery } from '@/lib/search';
 import { searchHref } from '@/lib/search-url';
-import { MAX_COMPARE, useApp } from '@/state/AppContext';
+import { useApp } from '@/state/AppContext';
 import type { ApplicationYear, Course } from '@/types';
 
 const EMPTY_QUERY = parseQuery('');
 
 /** A count in a sentence reads better as a figure with a thousands separator. */
 const n = (x: number) => x.toLocaleString('en-GB');
+const plural = (x: number, one: string, many: string) => (x === 1 ? one : many);
+
+/** Specialism chips shown on a subject tile before the rest are one link away. */
+const CHIPS = 5;
+/** Placeholder tiles while the catalogue loads, so the section does not change height. */
+const SKELETON_TILES = 6;
 
 /**
  * The landing page.
@@ -29,19 +35,7 @@ const n = (x: number) => x.toLocaleString('en-GB');
 export function LandingPage() {
   usePageTitle(null);
   const navigate = useNavigate();
-  const {
-    loading,
-    courses,
-    universities,
-    universityById,
-    eligibility,
-    hasVerifiedData,
-    entryYear,
-    setEntryYear,
-    savedCourseIds,
-    savedUniversityIds,
-    compareIds,
-  } = useApp();
+  const { loading, courses, universities, universityById, eligibility, hasVerifiedData, entryYear, setEntryYear } = useApp();
   const [q, setQ] = useState('');
 
   const submit = (e: FormEvent) => {
@@ -49,8 +43,10 @@ export function LandingPage() {
     navigate(searchHref({ q: q.trim() || undefined, year: entryYear }));
   };
 
-  /* ---- Subject index: counts identical to what the search page lists ---- */
-  const subjectRows = useMemo(() => {
+  /* ---- Subject tiles: counts identical to what the search page lists ----
+   * A subject appears only when it has courses for this entry year, so a subject
+   * that is in the model but not yet researched never shows an empty tile. */
+  const tiles = useMemo(() => {
     const listed = applyFilters({
       courses,
       universities: universityById,
@@ -59,20 +55,23 @@ export function LandingPage() {
       eligibility,
       shortlistedCourseIds: [],
     });
-    const bySub = new Map<string, { count: number; unis: Set<string> }>();
+    const byCat = new Map<string, { count: number; unis: Set<string>; subs: Map<string, number> }>();
     for (const c of listed) {
-      const e = bySub.get(c.subjectSubcategory) ?? { count: 0, unis: new Set<string>() };
+      const e = byCat.get(c.subjectCategory) ?? { count: 0, unis: new Set<string>(), subs: new Map<string, number>() };
       e.count += 1;
       e.unis.add(c.universityId);
-      bySub.set(c.subjectSubcategory, e);
+      e.subs.set(c.subjectSubcategory, (e.subs.get(c.subjectSubcategory) ?? 0) + 1);
+      byCat.set(c.subjectCategory, e);
     }
-    return SUBJECT_CATEGORIES.map((cat) => {
-      const subs = SUBCATEGORIES.filter((s) => s.category === cat.id)
-        .map((s) => ({ ...s, count: bySub.get(s.id)?.count ?? 0, unis: bySub.get(s.id)?.unis.size ?? 0 }))
-        .filter((s) => s.count > 0)
+    const out = SUBJECT_CATEGORIES.flatMap((cat) => {
+      const e = byCat.get(cat.id);
+      if (!e) return [];
+      const subs = SUBCATEGORIES.filter((x) => x.category === cat.id && (e.subs.get(x.id) ?? 0) > 0)
+        .map((x) => ({ id: x.id, label: x.label, count: e.subs.get(x.id) ?? 0 }))
         .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
-      return { ...cat, subs, total: subs.reduce((t, s) => t + s.count, 0) };
+      return [{ id: cat.id, label: cat.label, blurb: cat.blurb, count: e.count, unis: e.unis.size, subs }];
     });
+    return { list: out, universities: new Set(listed.map((c) => c.universityId)).size };
   }, [courses, universityById, eligibility, hasVerifiedData, entryYear]);
 
   /* ---- Record states and coverage, from every record, both years ---- */
@@ -126,19 +125,14 @@ export function LandingPage() {
   const feat = featured.length ? featured[featuredIndex % featured.length] : null;
 
   const [tableOpen, setTableOpen] = useState(false);
-  // Each column opens with its eight largest subjects; the rest are one press away.
-  const [expanded, setExpanded] = useState<Record<string, boolean>>({});
-  const FIRST = 8;
   const yearNum = Number(entryYear);
-  const savedCount = savedCourseIds.length + savedUniversityIds.length;
-  const maxMarks = Math.max(1, ...stats.rows.map((r) => r.verified + r.awaiting));
 
   return (
     <div className="lp">
       {/* ------------------------------ Hero ------------------------------ */}
       <section className="lp-hero" aria-labelledby="lp-h1">
         <div className="wrap lp-hero-in">
-            <p className="lp-eyebrow">UK Physics &amp; Engineering · {entryYear} entry</p>
+            <p className="lp-eyebrow">UK universities · {entryYear} entry</p>
             <h1 id="lp-h1" className="lp-h1">
               <span className="mask">
                 <span className="mask-in" style={{ ['--i' as string]: 0 }}>Find the course.</span>
@@ -148,9 +142,8 @@ export function LandingPage() {
               </span>
             </h1>
             <p className="lp-lede">
-              CourseScope compares published entry requirements for UK Physics and Engineering
-              degrees. Each requirement is read from the university’s own page and shown with its
-              source and date.
+              CourseScope compares the entry requirements UK universities publish for their degrees.
+              Each one is read from the university’s own page and shown with its source and date.
             </p>
 
             <form className="lp-search" role="search" onSubmit={submit}>
@@ -176,6 +169,15 @@ export function LandingPage() {
               </button>
             </form>
 
+            <p className="lp-examples">
+              <span>Try:</span>
+              {SEARCH_EXAMPLES.slice(0, 3).map((ex) => (
+                <Link key={ex} to={searchHref({ q: ex, year: entryYear })}>
+                  {ex}
+                </Link>
+              ))}
+            </p>
+
             <div className="lp-year">
               <EntryYearSwitch value={entryYear} onChange={setEntryYear} idPrefix="lp-year" />
               <p>
@@ -184,114 +186,67 @@ export function LandingPage() {
                   : `Applying in autumn ${yearNum - 1} for a September ${yearNum} start. Universities have not published these requirements yet.`}
               </p>
             </div>
-
-            <p className="lp-examples">
-              <span>Or start from:</span>
-              {SEARCH_EXAMPLES.slice(0, 3).map((ex) => (
-                <Link key={ex} to={searchHref({ q: ex, year: entryYear })}>
-                  {ex}
-                </Link>
-              ))}
-            </p>
-
-          <dl className="lp-facts" aria-label="What is in the catalogue">
-            <div>
-              <dt>courses with published 2027 requirements, each checked against its source</dt>
-              <dd>{loading ? '…' : n(stats.verified27)}</dd>
-            </div>
-            <div>
-              <dt>UK universities</dt>
-              <dd>{loading ? '…' : n(universities.length)}</dd>
-            </div>
-            <div>
-              <dt>courses awaiting our research</dt>
-              <dd>{loading ? '…' : n(stats.awaiting27)}</dd>
-            </div>
-          </dl>
         </div>
       </section>
 
-      {/* ------------------------- Subject index ------------------------- */}
+      {/* --------------------------- Subject tiles --------------------------- */}
       <section className="lp-sec" aria-labelledby="lp-subjects">
         <div className="wrap">
           <div className="lp-sec-head">
             <h2 id="lp-subjects" className="lp-h2">Browse by subject</h2>
             <p>
-              Counts are the courses listed for {entryYear} entry, and the universities that offer
-              them. Each row opens the search with that subject selected.
+              {loading
+                ? 'Loading the catalogue…'
+                : `${tiles.list.length} subjects at ${tiles.universities} universities, ${entryYear} entry.`}{' '}
+              <Link to="/browse" className="link">All specialisms</Link>
             </p>
           </div>
-          <div className="lp-subjects">
-            {subjectRows.map((cat) => (
-              <div key={cat.id} className="lp-col">
-                <div className="lp-col-head">
-                  <span>{cat.label}</span>
-                  <Link to={searchHref({ category: cat.id, year: entryYear })}>
-                    All {n(cat.total)} courses
-                  </Link>
-                </div>
-                <div className="lp-subj-cols" aria-hidden="true">
-                  <span>Subject</span>
-                  <span>Courses</span>
-                  <span>Unis</span>
-                </div>
-                <ul>
-                  {cat.subs.slice(0, FIRST).map((s) => (
-                    <li key={s.id}>
-                      <Link to={searchHref({ subcategory: s.id, year: entryYear })} className="lp-subj">
-                        <span className="lp-subj-name">{s.label}</span>
+          <ul className="lp-tiles">
+            {loading
+              ? Array.from({ length: SKELETON_TILES }, (_, k) => (
+                  <li key={k} className="lp-tile lp-tile-sk" aria-hidden="true" />
+                ))
+              : tiles.list.map((t) => (
+                  <li key={t.id} className={`lp-tile cat-${t.id}`}>
+                    <Link to={searchHref({ category: t.id, year: entryYear })} className="lp-subj">
+                      <span className="lp-subj-name">{t.label}</span>
+                      <span className="lp-subj-blurb">{t.blurb}</span>
+                      <span className="lp-subj-meta">
                         <span className="lp-subj-n">
-                          {n(s.count)}
-                          <span className="sr-only"> courses at </span>
+                          {n(t.count)}
+                          <span> {plural(t.count, 'course', 'courses')}</span>
                         </span>
                         <span className="lp-subj-u">
-                          {s.unis}
-                          <span className="sr-only"> universities</span>
+                          {t.unis}
+                          <span> {plural(t.unis, 'university', 'universities')}</span>
                         </span>
-                        <IconChevron width={16} height={16} className="lp-subj-go" aria-hidden />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-                {cat.subs.length > FIRST ? (
-                  <>
-                    <Collapse open={Boolean(expanded[cat.id])} id={`lp-more-${cat.id}`}>
-                      <ul>
-                        {cat.subs.slice(FIRST).map((s) => (
-                          <li key={s.id}>
-                            <Link to={searchHref({ subcategory: s.id, year: entryYear })} className="lp-subj">
-                              <span className="lp-subj-name">{s.label}</span>
-                              <span className="lp-subj-n">
-                                {n(s.count)}
-                                <span className="sr-only"> courses at </span>
+                      </span>
+                    </Link>
+                    {t.subs.length > 1 ? (
+                      <ul className="lp-chips" aria-label={`${t.label} specialisms`}>
+                        {t.subs.slice(0, CHIPS).map((x) => (
+                          <li key={x.id}>
+                            <Link to={searchHref({ subcategory: x.id, year: entryYear })} className="lp-chip">
+                              <span className="lp-chip-name">{x.label}</span>
+                              <span className="lp-chip-n">
+                                {n(x.count)}
+                                <span className="sr-only"> courses</span>
                               </span>
-                              <span className="lp-subj-u">
-                                {s.unis}
-                                <span className="sr-only"> universities</span>
-                              </span>
-                              <IconChevron width={16} height={16} className="lp-subj-go" aria-hidden />
                             </Link>
                           </li>
                         ))}
+                        {t.subs.length > CHIPS ? (
+                          <li>
+                            <Link to="/browse" className="lp-chip lp-chip-more">
+                              All {t.subs.length} specialisms
+                            </Link>
+                          </li>
+                        ) : null}
                       </ul>
-                    </Collapse>
-                    <button
-                      type="button"
-                      className="disclose lp-more-btn"
-                      aria-expanded={Boolean(expanded[cat.id])}
-                      aria-controls={`lp-more-${cat.id}`}
-                      onClick={() => setExpanded((e) => ({ ...e, [cat.id]: !e[cat.id] }))}
-                    >
-                      <IconChevron width={14} height={14} />
-                      {expanded[cat.id]
-                        ? `Show fewer ${cat.label.toLowerCase()} subjects`
-                        : `Show all ${cat.subs.length} ${cat.label.toLowerCase()} subjects`}
-                    </button>
-                  </>
-                ) : null}
-              </div>
-            ))}
-          </div>
+                    ) : null}
+                  </li>
+                ))}
+          </ul>
         </div>
       </section>
 
@@ -352,110 +307,45 @@ export function LandingPage() {
         </section>
       ) : null}
 
-      {/* ----------------------------- Method ----------------------------- */}
-      <section className="lp-sec" aria-labelledby="lp-method">
-        <div className="wrap">
-          <div className="lp-sec-head">
-            <h2 id="lp-method" className="lp-h2">How the comparison works</h2>
-            <p>
-              <Link to="/about" className="link">Read the full methodology</Link>
-            </p>
-          </div>
-          <ol className="lp-steps">
-            <li>
-              <span className="lp-step-n" aria-hidden="true">1</span>
-              <h3>Read from the university</h3>
-              <p>
-                Entry requirements are taken from each university’s own course page for one specific
-                entry year. Nothing is estimated, and 2027 records are never carried into 2028.
-              </p>
-            </li>
-            <li>
-              <span className="lp-step-n" aria-hidden="true">2</span>
-              <h3>Recorded with its source</h3>
-              <p>
-                Every course keeps the page it was read from and the date it was checked, so you can
-                open the original and confirm it yourself.
-              </p>
-            </li>
-            <li>
-              <span className="lp-step-n" aria-hidden="true">3</span>
-              <h3>Compared with your grades, and only that</h3>
-              <p>
-                Add your A-Levels and each course shows whether they meet the published academic
-                requirements. That is not the chance of an offer: interviews, admissions tests and
-                competition for places all still apply.
-              </p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
       {/* ------------------------ Record states + coverage ------------------------ */}
       <section className="lp-sec lp-sec-tint" aria-labelledby="lp-states">
         <div className="wrap">
           <div className="lp-sec-head">
             <h2 id="lp-states" className="lp-h2">Every record says where it stands</h2>
             <p>
-              Each course carries one of three states.
               {stats.firstChecked && stats.lastChecked
-                ? ` Sources were checked between ${formatDate(stats.firstChecked)} and ${formatDate(stats.lastChecked)}.`
-                : ''}{' '}
+                ? `Sources were checked between ${formatDate(stats.firstChecked)} and ${formatDate(stats.lastChecked)}. `
+                : ''}
               Nothing is filled in from previous years or estimated.
             </p>
           </div>
           <div className="lp-states">
             <div className="lp-state">
               <span className="lp-state-tag lp-ok">{VERIFICATION_LABEL.verified}</span>
-              <b>{n(stats.verified27)}</b>
+              <b>{loading ? '…' : n(stats.verified27)}</b>
               <span className="lp-state-year">2027 entry</span>
               <p>Checked against the university’s official source, on the date shown on each course.</p>
             </div>
             <div className="lp-state">
               <span className="lp-state-tag lp-wait">{VERIFICATION_LABEL['awaiting-data']}</span>
-              <b>{n(stats.awaiting27)}</b>
+              <b>{loading ? '…' : n(stats.awaiting27)}</b>
               <span className="lp-state-year">2027 entry</span>
-              <p>
-                A real course whose requirements we have not yet checked, so none are shown.
-              </p>
+              <p>A real course whose requirements we have not yet checked, so none are shown.</p>
             </div>
             <div className="lp-state">
               <span className="lp-state-tag lp-wait">{VERIFICATION_LABEL['awaiting-publication']}</span>
-              <b>{n(stats.waiting28)}</b>
+              <b>{loading ? '…' : n(stats.waiting28)}</b>
               <span className="lp-state-year">2028 entry</span>
-              <p>
-                The university has not published requirements for this year yet. That is its
-                publication cycle, not a gap in our research.
-              </p>
+              <p>The university has not published this year yet. That is its cycle, not a gap in our research.</p>
             </div>
           </div>
 
-          <h3 className="lp-h3">Coverage, university by university</h3>
           <p className="lp-note">
-            Bar length is the number of 2027-entry courses. Listed alphabetically, not ranked.
+            Add your A-Levels and each course shows whether they meet its published academic requirements. That is
+            not the chance of an offer: interviews, admissions tests and competition for places all still apply.{' '}
+            <Link to="/about" className="link">Read the methodology</Link>
           </p>
-          <ul className="lp-cov">
-            {stats.rows.map((r) => (
-              <li key={r.id}>
-                <span className="lp-cov-name">{r.name}</span>
-                <span
-                  className="lp-cov-marks"
-                  role="img"
-                  aria-label={`${r.name}: ${r.verified} verified, ${r.awaiting} not verified yet`}
-                  style={{ ['--w' as string]: `${((r.verified + r.awaiting) / maxMarks) * 100}%` }}
-                >
-                  <i className="lp-cov-v" style={{ flexGrow: r.verified }} />
-                  {r.awaiting > 0 ? <i className="lp-cov-a" style={{ flexGrow: r.awaiting }} /> : null}
-                </span>
-                <span className="lp-cov-n">{r.verified + r.awaiting}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="lp-legend">
-            <span><i className="lp-cov-v" /> Verified for 2027</span>
-            <span><i className="lp-cov-a" /> Not verified by us yet</span>
-            <span>All 2028 entries: university has not published</span>
-          </p>
+
           <button
             type="button"
             className="disclose lp-table-btn"
@@ -489,34 +379,6 @@ export function LandingPage() {
               </table>
             </div>
           </Collapse>
-        </div>
-      </section>
-
-      {/* ------------------------- Shortlist and compare ------------------------- */}
-      <section className="lp-sec lp-sec-tight" aria-label="Your shortlist and comparison">
-        <div className="wrap lp-pair">
-          <div className="lp-pair-card">
-            <div>
-              <h2 className="lp-h3"><IconHeart width={16} height={16} aria-hidden /> Shortlist</h2>
-              <p>
-                {savedCount > 0
-                  ? `${savedCount} saved in this browser. Nothing is sent anywhere.`
-                  : 'Courses you save stay in this browser. Nothing is sent anywhere.'}
-              </p>
-            </div>
-            <Link to="/shortlist" className="btn-secondary">View shortlist</Link>
-          </div>
-          <div className="lp-pair-card">
-            <div>
-              <h2 className="lp-h3"><IconCompare width={16} height={16} aria-hidden /> Compare</h2>
-              <p>
-                {compareIds.length > 0
-                  ? `${compareIds.length} of ${MAX_COMPARE} courses selected, side by side with differences highlighted.`
-                  : `Put up to ${MAX_COMPARE} courses side by side, with differences highlighted.`}
-              </p>
-            </div>
-            <Link to="/compare" className="btn-secondary">Open compare</Link>
-          </div>
         </div>
       </section>
     </div>

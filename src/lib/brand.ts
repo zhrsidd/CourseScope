@@ -23,16 +23,16 @@
 export const BRAND_NAME = 'CourseScope';
 
 /** Descriptive subtitle. Describes scope; never implies an admissions outcome. */
-export const BRAND_SUBTITLE = 'UK Physics & Engineering Course Finder';
+export const BRAND_SUBTITLE = 'UK Degree Entry Requirements';
 
 /** Compact form for the desktop header. */
-export const BRAND_SHORT_SUBTITLE = 'UK Physics & Engineering';
+export const BRAND_SHORT_SUBTITLE = 'UK Entry Requirements';
 
 /** Full document title: the home page's tab title and the static <title>. */
 export const BRAND_TITLE = `${BRAND_NAME} — ${BRAND_SUBTITLE}`;
 
 export const BRAND_DESCRIPTION =
-  'Compare UK university Physics and Engineering courses, published A-Level entry requirements, admissions tests and application routes.';
+  'Compare UK university courses by their published A-Level entry requirements, admissions tests and application routes.';
 
 /** One-sentence positioning, used to open the methodology page. */
 export const BRAND_POSITIONING =

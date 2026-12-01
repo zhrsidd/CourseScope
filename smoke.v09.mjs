@@ -591,16 +591,16 @@ log('\n20. v1.0.0 — CourseScope BRAND AND PRODUCTION CONFIG');
   const { ctx, page } = await makeCtx({ width: 1440, height: 1000 });
   await goto(page, '/');
   t('home tab title is the CourseScope title',
-    (await page.title()) === 'CourseScope — UK Physics & Engineering Course Finder', await page.title());
+    (await page.title()) === 'CourseScope — UK Degree Entry Requirements', await page.title());
   const header = await page.locator('header').first().innerText();
   t('header shows CourseScope', /CourseScope/.test(header));
-  t('  …with the desktop subtitle', /UK Physics & Engineering/.test(header));
+  t('  …with the desktop subtitle', /UK Entry Requirements/.test(header));
   t('  …and the mark is present and decorative',
     (await page.locator('header svg[aria-hidden="true"]').count()) > 0);
   t('old generic name is not rendered anywhere on the home page',
     !/UK University Course Finder/.test(await body(page)));
   t('the landing page states what CourseScope does',
-    /CourseScope compares published entry requirements for UK Physics and Engineering degrees\./.test(await main(page)));
+    /CourseScope compares the entry requirements UK universities publish for their degrees\./.test(await main(page)));
   await goto(page, '/search');
   t('explorer intro is the requested line',
     /Compare published entry requirements, admissions tests and application routes across UK universities\./.test(await main(page)));
@@ -616,7 +616,7 @@ log('\n20. v1.0.0 — CourseScope BRAND AND PRODUCTION CONFIG');
     canonical: document.querySelector('link[rel="canonical"]')?.getAttribute('href') ?? null,
   }));
   t('metadata uses CourseScope', og.site === 'CourseScope' && /^CourseScope — /.test(og.title ?? ''), JSON.stringify(og.site));
-  t('  …and the brief’s description', /^Compare UK university Physics and Engineering courses/.test(og.desc ?? ''));
+  t('  …and the brief’s description', /^Compare UK university courses by their published A-Level entry requirements/.test(og.desc ?? ''));
   t('  …and a canonical link from the configured production URL',
     og.canonical === prodEnv.VITE_SITE_URL, og.canonical ?? 'none');
   await goto(page, '/about');
@@ -991,8 +991,8 @@ log('\n24. v2 — LANDING PAGE, #/search ROUTE, LEGACY URLS, SHAREABLE FILTERS')
   await page.waitForTimeout(700);
   const resText = await page.locator('.res-count').first().innerText();
   const resN = parseInt((resText.match(/of (\d[\d,]*)/) ?? resText.match(/(\d[\d,]*)/))[1].replace(/,/g, ''), 10);
-  t('a subject row opens #/search with exactly the number of courses it advertises', resN === rowCount, `${rowCount} vs ${resN}`);
-  t('  …and the address carries the subject and the year', /^#\/search\?subcategory=[a-z-]+&year=2027$/.test(await page.evaluate(() => location.hash)));
+  t('a subject tile opens #/search with exactly the number of courses it advertises', resN === rowCount, `${rowCount} vs ${resN}`);
+  t('  …and the address carries the subject and the year', /^#\/search\?category=[a-z-]+&year=2027$/.test(await page.evaluate(() => location.hash)));
 
   for (const [legacy, needle] of [['/?q=physics', 'q=physics'], ['/?category=engineering', 'category=engineering'], ['/?subcategory=astrophysics', 'subcategory=astrophysics'], ['/?university=imperial', 'university=imperial']]) {
     await goto(page, legacy);
