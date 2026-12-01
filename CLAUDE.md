@@ -134,6 +134,8 @@ These come before any coding rule.
 
 ## Design rules
 
+Before any UI/UX implementation or review, consult the [anti-generic AI web design guide](docs/ANTI_GENERIC_AI_WEB_DESIGN.md) for relevant anti-patterns, interaction design, accessibility and verification checklists. Apply it as a quality reference, not a replacement for the CourseScope-specific rules below. Prioritise clear, source-backed course comparisons, honest eligibility and unavailable-data states, and efficient student workflows over decorative novelty.
+
 `src/styles/tokens.css` is the source of truth; Tailwind reads it through `tailwind.config.js`.
 
 - **Tokens only.** No new hex values, font sizes, radii or durations in components.
