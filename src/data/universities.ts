@@ -906,6 +906,27 @@ const SEEDS: UniversitySeed[] = [
       { label: 'UCAS equal consideration deadline', notes: 'The standard UCAS deadline for courses starting the following autumn.' },
     ],
   },
+  // Added with Veterinary batch V1. No ranking positions are seeded.
+  {
+    id: 'rvc',
+    name: 'Royal Veterinary College',
+    shortName: 'RVC',
+    initials: 'RVC',
+    city: 'London',
+    region: 'London',
+    domain: 'rvc.ac.uk',
+    departments: ['Royal Veterinary College'],
+  },
+  {
+    id: 'surrey',
+    name: 'University of Surrey',
+    shortName: 'Surrey',
+    initials: 'SUR',
+    city: 'Guildford',
+    region: 'South East England',
+    domain: 'surrey.ac.uk',
+    departments: ['School of Veterinary Medicine'],
+  },
   {
     id: 'exeter',
     name: 'University of Exeter',

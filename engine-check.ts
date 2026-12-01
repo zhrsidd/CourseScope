@@ -47,6 +47,7 @@ import {
   batch11MedicineCourses,
   batch12MedicineCourses,
   dentistryD1Courses,
+  veterinaryV1Courses,
 } from '@/data';
 import { shells2028 } from '@/data/courses.2028-shells';
 import { course, offer, atLeastAt, oneOf } from '@/data/builders';
@@ -6605,8 +6606,8 @@ check(
         && c.provenance.sourceTitle && c.provenance.lastVerified === '2026-11-24'), true);
   check('  …three new universities, each served, none with ranking positions',
     ['newcastle', 'liverpool', 'exeter'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 0), true);
-  check('Universities added for health subjects alone: Hull York, Newcastle, Liverpool, Exeter',
-    [...medicineOnlyUniversityIds].sort().join(','), 'exeter,hyms,liverpool,newcastle');
+  check('Universities added for health subjects alone: Hull York, Newcastle, Liverpool, Exeter, RVC, Surrey',
+    [...medicineOnlyUniversityIds].sort().join(','), 'exeter,hyms,liverpool,newcastle,rvc,surrey');
   check('Keele and Leicester are not listed (2026-cycle page; bot challenge)',
     universities.some((u) => u.id === 'keele' || u.id === 'leicester'), false);
   check('Newcastle cites its 2027 Admissions Policy as a second source',
@@ -6691,6 +6692,37 @@ check(
   const uniById = Object.fromEntries(universities.map((u) => [u.id, u]));
   check('No Dentistry course is shown a deadline after October of the year before entry',
     recs.flatMap((c) => deadlinesForCourse(uniById[c.universityId], c)).filter((d) => d.date && d.date > '2026-10-31').length, 0);
+}
+
+/* ================================================================== */
+/* 37. Veterinary batch V1                                             */
+/* ================================================================== */
+{
+  console.log('\n37 — Veterinary Medicine (batch V1)');
+  const recs = veterinaryV1Courses;
+  check('V1: eight Veterinary records, D100, verified for 2027 with source, title and date',
+    recs.length === 8 && recs.every((c) => c.subjectCategory === 'veterinary' && c.degreeType === 'BVet' && c.courseCode === 'D100'
+      && c.provenance.verificationStatus === 'verified' && c.provenance.sourceUrl && c.provenance.sourceTitle
+      && c.provenance.lastVerified === '2026-12-01' && c.applicationYear === '2027' && courseById[c.id]), true);
+  check('  …only Cambridge names an admissions test (ESAT); the rest record silence, never “none”',
+    recs.map((c) => `${c.universityId}:${c.admissionsTest.code}`).filter((x) => !x.endsWith(':unknown')).join(','), 'cambridge:esat');
+  check('Cambridge’s RCVS accreditation warning is on the record, not only in research',
+    /will not enrol new students in October 2027/.test(courseById['cambridge-veterinary-medicine-vetmb--2027'].cycleNote ?? ''), true);
+  check('RVC and Surrey are served universities with no ranking positions',
+    ['rvc', 'surrey'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 0), true);
+  const v = (id: string, al: [string, string][]) => evaluateCourse(courseById[id], profile(al)).verdict;
+  check('Liverpool: Biology and Chemistry at AAA meets',
+    v('liverpool-veterinary-science-bvsc--2027', [['Biology', 'A'], ['Chemistry', 'A'], ['Physics', 'A']]), 'meets');
+  check('  …without A-level Chemistry it is review (the AS-level route), never a fail',
+    v('liverpool-veterinary-science-bvsc--2027', [['Biology', 'A'], ['Physics', 'A'], ['Mathematics', 'A']]), 'review-required');
+  check('Cambridge: Chemistry and Maths at A*AA meets; without Chemistry does not',
+    `${v('cambridge-veterinary-medicine-vetmb--2027', [['Chemistry', 'A*'], ['Mathematics', 'A'], ['History', 'A']])}/${v('cambridge-veterinary-medicine-vetmb--2027', [['Biology', 'A*'], ['Mathematics', 'A'], ['Physics', 'A']])}`,
+    'meets/does-not-meet');
+  check('Nottingham: AAB with A in Human Biology and Chemistry meets',
+    v('nottingham-veterinary-medicine-surgery-bvmbvs--2027', [['Human Biology', 'A'], ['Chemistry', 'A'], ['History', 'B']]), 'meets');
+  check('Search: “vet” and “veterinary medicine” return all eight and no Medicine course',
+    recs.every((c) => search('vet').some((r) => r.id === c.id) && search('veterinary medicine').some((r) => r.id === c.id))
+      && !search('veterinary medicine').some((r) => r.subjectCategory === 'medicine'), true);
 }
 
 console.log(failures === 0 ? '\nAll checks passed.' : `\n${failures} check(s) failed.`);

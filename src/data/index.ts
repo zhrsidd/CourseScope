@@ -59,6 +59,14 @@ import { dentD1Glasgow } from './courses.dent.d1.glasgow';
 import { dentD1Kcl } from './courses.dent.d1.kcl';
 import { dentD1Liverpool } from './courses.dent.d1.liverpool';
 import { dentD1Sheffield } from './courses.dent.d1.sheffield';
+import { vetV1Bristol } from './courses.vet.v1.bristol';
+import { vetV1Cambridge } from './courses.vet.v1.cambridge';
+import { vetV1Edinburgh } from './courses.vet.v1.edinburgh';
+import { vetV1Glasgow } from './courses.vet.v1.glasgow';
+import { vetV1Liverpool } from './courses.vet.v1.liverpool';
+import { vetV1Nottingham } from './courses.vet.v1.nottingham';
+import { vetV1Rvc } from './courses.vet.v1.rvc';
+import { vetV1Surrey } from './courses.vet.v1.surrey';
 
 export {
   universities,
@@ -265,6 +273,14 @@ export const batch12MedicineCourses: Course[] = [
  * research/dentistry-d1.md.
  */
 export const dentistryD1Courses: Course[] = [dentD1Birmingham, dentD1Bristol, dentD1Glasgow, dentD1Kcl, dentD1Liverpool, dentD1Sheffield];
+
+/**
+ * Veterinary batch V1 — Bristol, Cambridge, Edinburgh, Glasgow, Liverpool,
+ * Nottingham, Royal Veterinary College and Surrey, verified for 2027 entry on
+ * 2026-12-01. RVC and Surrey are new university records. Research note:
+ * research/veterinary-v1.md.
+ */
+export const veterinaryV1Courses: Course[] = [vetV1Bristol, vetV1Cambridge, vetV1Edinburgh, vetV1Glasgow, vetV1Liverpool, vetV1Nottingham, vetV1Rvc, vetV1Surrey];
 export * from './taxonomy';
 // Tuition fees are deliberately NOT re-exported here: they are ~280 KB of data used only by the course
 // page and the admin view, and re-exporting them put them in the catalogue chunk every page waits for.
@@ -294,6 +310,7 @@ const seedRows: Course[] = [
   ...batch11MedicineCourses,
   ...batch12MedicineCourses,
   ...dentistryD1Courses,
+  ...veterinaryV1Courses,
   ...shells2028,
 ];
 

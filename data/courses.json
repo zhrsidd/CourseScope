@@ -46057,6 +46057,685 @@
       }
     },
     {
+      "slug": "bristol-veterinary-science-bvsc",
+      "universityId": "bristol",
+      "name": "Veterinary Science",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVSc",
+      "durationYears": null,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is headed “2027 entry”.",
+      "rawRequirementText": "AAA including Chemistry and one of Biology, Physics, Mathematics or Further Mathematics.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard offer",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Physics",
+                "Mathematics",
+                "Further Mathematics"
+              ],
+              "minimumGrade": "A",
+              "description": "One of Biology, Physics, Mathematics or Further Mathematics."
+            }
+          ],
+          "rawText": "AAA including Chemistry and one of Biology, Physics, Mathematics or Further Mathematics."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "ABB",
+          "required": [
+            [
+              "Chemistry",
+              "B"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Physics",
+                "Mathematics",
+                "Further Mathematics"
+              ],
+              "minimumGrade": "B",
+              "description": "One of Biology, Physics, Mathematics or Further Mathematics."
+            },
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Chemistry",
+                "Biology",
+                "Physics",
+                "Mathematics",
+                "Further Mathematics"
+              ],
+              "grade": "A",
+              "count": 1,
+              "description": "AB in any order across Chemistry and the second subject."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "ABB including AB (in any order) in Chemistry and one of Biology, Physics, Mathematics or Further Mathematics."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "ABB including AB (in any order) in Chemistry and one of Biology, Physics, Mathematics or Further Mathematics."
+      },
+      "gcseRequirements": "GCSE Mathematics and English at 4 (C), or equivalent.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "DEADLINE: “The closing date for Veterinary Science UCAS applications is 15 October” (no year printed). Use no more than four vet choices on UCAS. Graduates need a 2:1 plus BBB at A-level with Chemistry and one of the listed subjects.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/",
+        "sourceUrl": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/",
+        "sourceTitle": "BVSc Veterinary Science | Study at Bristol | University of Bristol",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "cambridge-veterinary-medicine-vetmb",
+      "universityId": "cambridge",
+      "name": "Veterinary Medicine",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "VetMB",
+      "durationYears": 6,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "“The entry requirements listed are for entry in 2027 or deferred entry in 2028.” Start date October 2027. IMPORTANT: Cambridge says the course will not enrol new students in October 2027 if RCVS accreditation is made terminal or revoked after the October 2026 visit.",
+      "rawRequirementText": "Minimum offer level A level: A*AA. To apply to any of our Colleges for Veterinary Medicine, you will need A levels/IB Higher Levels (or the equivalent) in: Chemistry; At least one of Biology, Mathematics, or Physics. Most applicants for Veterinary Medicine at Cambridge have at least three science/mathematics A levels.",
+      "minimumEntryStandard": "A*AA",
+      "offers": [
+        {
+          "label": "Minimum offer level",
+          "gradeProfile": "A*AA",
+          "required": [
+            "Chemistry"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": null,
+              "description": "At least one of Biology, Mathematics or Physics."
+            }
+          ],
+          "rawText": "A*AA. Chemistry; at least one of Biology, Mathematics, or Physics."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "esat",
+        "name": null,
+        "requirement": "required",
+        "modules": [],
+        "moduleNote": null,
+        "details": "All applicants for Veterinary Medicine take the Engineering and Science Admissions Test (ESAT) at an authorised centre, registering in advance.",
+        "officialUrl": "https://www.undergraduate.study.cam.ac.uk/apply/how/science-engineering-admission-test",
+        "notes": null
+      },
+      "interview": "not-stated",
+      "interviewNote": "The course page links to Cambridge’s general interview pages but does not describe a Veterinary Medicine interview.",
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "gcseRequirements": "No GCSE requirement is published on this course page.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "ACCREDITATION RISK: Cambridge expects an RCVS decision after a visit in October 2026. If accreditation is made terminal or revoked, the course will not enrol new students in October 2027; Cambridge says the outcome will be known before offers must be accepted. AGE: 18 by 1 March of year 1. You cannot apply if you have failed or been excluded from another veterinary school. Most Colleges set offers at A*AA but may ask for more; check your College. At least two weeks of vocational experience is recommended.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb",
+        "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb",
+        "sourceTitle": "Veterinary Medicine, VetMB | Undergraduate Study",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "edinburgh-veterinary-medicine-bvms",
+      "universityId": "edinburgh",
+      "name": "Veterinary Medicine",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVM&S",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Year of entry: 2027”. Requirements read in a rendered page with each A-level option selected.",
+      "rawRequirementText": "AAA in one set of exams. Chemistry at A. Biology at A.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard requirements",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ],
+            [
+              "Biology",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "AAA in one set of exams. Chemistry at A. Biology at A."
+        },
+        {
+          "label": "Widening access requirements",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ],
+            [
+              "Biology",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "isContextual": true,
+          "rawText": "AAB in one set of exams. Chemistry at A. Biology at A."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "AAB in one set of exams, still with Chemistry and Biology at A, for widening access applicants."
+      },
+      "gcseRequirements": "English at B or 6.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "A BTEC National Extended Certificate in Applied Human Biology at D is accepted in place of A-level Biology.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://study.ed.ac.uk/programmes/undergraduate/356-veterinary-medicine-5-year-programme",
+        "sourceUrl": "https://study.ed.ac.uk/programmes/undergraduate/356-veterinary-medicine-5-year-programme",
+        "sourceTitle": "Veterinary Medicine (5-year programme) BVM&S - Undergraduate programmes | The University of Edinburgh",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "glasgow-veterinary-medicine-bvms",
+      "universityId": "glasgow",
+      "name": "Veterinary Medicine & Surgery",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVMS",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is in Glasgow’s 2027 Degree programmes A–Z.",
+      "rawRequirementText": "A-level Standard Entry Requirements: AAA. Additional requirements: A-levels Chemistry and Biology. GCSE English at Grade B or 5. Practical experience. Interview.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A-level standard entry requirements",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ],
+            [
+              "Biology",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "AAA. A-levels Chemistry and Biology."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "Interview is listed among the A-level requirements.",
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": "Adjusted requirements are printed for Scottish Highers only."
+      },
+      "gcseRequirements": "GCSE English at grade B or 5.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "PRACTICAL EXPERIENCE is required: applicants are expected to have livestock husbandry and animal handling experience and to have shadowed a vet; no set amount is specified. DEADLINE: “15th October for entry the following year.”",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/",
+        "sourceUrl": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/",
+        "sourceTitle": "University of Glasgow - Undergraduate study - 2027 Degree programmes A‑Z - Veterinary Medicine & Surgery",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "liverpool-veterinary-science-bvsc",
+      "universityId": "liverpool",
+      "name": "Veterinary Science",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVSc",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives a 2027 start and “15 October 2026” as the application date.",
+      "rawRequirementText": "AAA including Biology (or Human Biology) and Chemistry. If Chemistry is not taken at A level, it must be taken at AS level (at grade B or above) and the second A level must be another academic science-related subject.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard offer",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ],
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "AAA including Biology (or Human Biology) and Chemistry."
+        },
+        {
+          "label": "With Chemistry at AS level",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "manual-review",
+              "description": "Chemistry taken at AS level at grade B or above, with the second A-level another academic science-related subject. AS grades are not part of your profile, so this route cannot be checked here."
+            }
+          ],
+          "rawText": "If Chemistry is not taken at A level, it must be taken at AS level (at grade B or above) and the second A level must be another academic science-related subject."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Eligible applicants may automatically qualify for up to a two-grade reduction; no specific reduced offer is printed."
+      },
+      "gcseRequirements": "At least five GCSEs at grade 7 (A), including two sciences, with at least grade 6 (B) in English (Literature or Language) and Mathematics.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "WORK EXPERIENCE in both animal husbandry and a clinical veterinary setting is expected. A pass in the science practical is required for A-level sciences. An occupational health assessment is part of registration.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.liverpool.ac.uk/courses/veterinary-science-bvsc",
+        "sourceUrl": "https://www.liverpool.ac.uk/courses/veterinary-science-bvsc",
+        "sourceTitle": "Veterinary Science BVSc | Courses | University of Liverpool",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "nottingham-veterinary-medicine-surgery-bvmbvs",
+      "universityId": "nottingham",
+      "name": "Veterinary Medicine and Surgery",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVM BVS with BVMedSci",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "“The entrance requirements listed apply to 2027 entry.”",
+      "rawRequirementText": "AAB. A in biology (or human biology) and chemistry. B in a third subject.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Typical offer",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ],
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "A in biology (or human biology) and chemistry. B in a third subject."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "gcseRequirements": "Five GCSEs at grade 7 (A), including Biology and Chemistry (or double science) and either Physics or Maths; Maths at 6 (B) and English Language at 4 (C).",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "Nottingham also offers this degree with a Gateway Year and with a Preliminary Year; those are separate applications and are not included here.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html",
+        "sourceUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html",
+        "sourceTitle": "Veterinary Medicine and Surgery BVM BVS with BVMedSci | University of Nottingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "rvc-veterinary-medicine-bvetmed",
+      "universityId": "rvc",
+      "name": "Veterinary Medicine",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVetMed (Hons)",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The course page does not print an entry year beside the requirements; its widening participation criteria are titled “2026 entry onwards”.",
+      "rawRequirementText": "AAA in three A Level subjects: Biology at grade A, Chemistry at grade A, A third subject of your choice. The third A Level subject should not overlap with Biology or Chemistry, and cannot be General Studies. A* grades are not required.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard offer",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ],
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "AAA in three A Level subjects: Biology at grade A, Chemistry at grade A, a third subject of your choice."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "ABB",
+          "required": [
+            "Biology",
+            "Chemistry"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "grade": "A",
+              "count": 1,
+              "description": "An A in Biology or Chemistry."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Offers of ABB (with an A in Biology or Chemistry) will be made to those meeting certain Widening Participation (WP) criteria."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "The requirements are those needed “to be considered for interview”.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "ABB with an A in Biology or Chemistry, for applicants meeting the RVC’s widening participation criteria."
+      },
+      "gcseRequirements": "GCSE requirements apply; see the RVC course page.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "The third A-level must not overlap with Biology or Chemistry and cannot be General Studies. A* grades give no advantage. A pass in the science practical is required. Restrictions apply to resits.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.rvc.ac.uk/study/undergraduate/bachelor-of-veterinary-medicine",
+        "sourceUrl": "https://www.rvc.ac.uk/study/undergraduate/bachelor-of-veterinary-medicine",
+        "sourceTitle": "Bachelor of Veterinary Medicine - Undergraduate - Study - Royal Veterinary College",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "surrey-veterinary-medicine-science-bvmsci",
+      "universityId": "surrey",
+      "name": "Veterinary Medicine and Science",
+      "subjectCategory": "veterinary",
+      "subjectSubcategory": "veterinary",
+      "degreeType": "BVet",
+      "awardLabel": "BVMSci (Hons)",
+      "durationYears": 5,
+      "durationYearsMax": null,
+      "courseCode": "D100",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is titled “2027 entry” with a September 2027 start.",
+      "rawRequirementText": "BVMSci (Hons): AAA. Required subjects: Biology and Chemistry.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Typical offer",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ],
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "AAA. Required subjects: Biology and Chemistry."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": "Shortlisting includes an online questionnaire; the page does not describe an interview.",
+      "contextualOffer": {
+        "availability": "no",
+        "details": "Contextual applicants are directed to the separate Veterinary Medicine Foundation Year; no reduced BVMSci offer is printed."
+      },
+      "gcseRequirements": "Five GCSEs at grade 7 (A), including Chemistry and Biology (or Double Science).",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "WORK EXPERIENCE: “We do not require evidence of veterinary work experience as part of your application”, though animal-related experience is encouraged.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science",
+        "sourceUrl": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science",
+        "sourceTitle": "Veterinary Medicine and Science BVMSci (Hons) degree course 2027 entry | University of Surrey",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
       "slug": "oxford-physics-mphys",
       "universityId": "oxford",
       "name": "Physics",

@@ -23,6 +23,13 @@ The student-facing release notes are also shown in the app, on the methodology p
   UCL's page returns a Cloudflare bot challenge to a scripted request and was not read. Model additions: subject
   category `medicine`, subcategory `medicine`, degree type `MB` (the award title stays per record), admissions
   test `ucat`, and `Human Biology` in the subject list. Search understands "medicine"/"medical" and "UCAT".
+- **Veterinary Medicine, batch V1.** Eight veterinary degrees (all D100) verified for 2027 entry on 2026-12-01
+  (research note `research/veterinary-v1.md`): Bristol BVSc, Cambridge VetMB, Edinburgh BVM&S, Glasgow BVMS,
+  Liverpool BVSc, Nottingham BVM BVS, Royal Veterinary College BVetMed and Surrey BVMSci. RVC and Surrey are new
+  university records (28 served). Cambridge's RCVS accreditation warning (no October 2027 intake if accreditation
+  is made terminal or revoked) is carried into the record. Only Cambridge names an admissions test (ESAT); the
+  others' silence is recorded as "not recorded", not "no test". Liverpool's AS-level Chemistry route is a
+  manual-review pathway, so it never produces a false fail. Section 37.
 - **Dentistry, batch D1.** Six dental degrees verified for 2027 entry on 2026-11-24 (research note
   `research/dentistry-d1.md`): Birmingham BDS (A200), Bristol BDS (A206), Glasgow BDS (A200), King's BDS (A205),
   Liverpool BDS (A200) and Sheffield BDS (A200). Not added: Newcastle (no A-level subject rule on its course page or
