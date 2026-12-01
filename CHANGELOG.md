@@ -5,6 +5,12 @@ The student-facing release notes are also shown in the app, on the methodology p
 
 ## Unreleased
 
+- **Five more subjects.** Pharmacy (7 MPharm courses), Biomedical Sciences (7), Nursing (9, across adult, child and
+  mental health fields, each its own record with its own UCAS code), Physiotherapy (1) and Physician Associate (1).
+  All read from the universities' own pages on 2026-12-01 for 2027 entry, with research notes in `research/`.
+  Keele and Reading are new universities. Most physician associate degrees are postgraduate and are not listed.
+  Not recorded: pages that could not be read or that print no grade profile (see each research note).
+
 - **New home page.** The home is now subject-first: a short hero (headline, search, entry year, a row of
   example searches), a grid of subject tiles, one verbatim requirement with its source, and one strip for the
   three record states. Each tile has the subject's accent bar, its course and university counts, and specialism

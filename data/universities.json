@@ -1182,6 +1182,88 @@
     "verificationStatus": "demo"
   },
   {
+    "id": "keele",
+    "slug": "keele",
+    "name": "Keele University",
+    "shortName": "Keele",
+    "initials": "KEE",
+    "city": "Keele",
+    "region": "West Midlands",
+    "country": "United Kingdom",
+    "website": "https://www.keele.ac.uk",
+    "admissionsUrl": null,
+    "departments": [],
+    "admissionsOverview": {
+      "typicalOffer": null,
+      "requiredSubjectsNote": null,
+      "furtherMathematics": "unknown",
+      "furtherMathematicsNote": null,
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "admissionsTestsNote": null,
+      "interviews": "not-stated",
+      "interviewsNote": null,
+      "internationalNotes": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "applicationDeadline": null,
+      "provenance": {
+        "verificationStatus": "demo",
+        "identityVerification": "official-page",
+        "identityNote": null,
+        "officialUrl": "https://www.keele.ac.uk",
+        "sourceUrl": null,
+        "sourceTitle": null,
+        "lastVerified": null,
+        "sources": []
+      }
+    },
+    "verificationStatus": "demo"
+  },
+  {
+    "id": "reading",
+    "slug": "reading",
+    "name": "University of Reading",
+    "shortName": "Reading",
+    "initials": "REA",
+    "city": "Reading",
+    "region": "South East England",
+    "country": "United Kingdom",
+    "website": "https://www.reading.ac.uk",
+    "admissionsUrl": null,
+    "departments": [],
+    "admissionsOverview": {
+      "typicalOffer": null,
+      "requiredSubjectsNote": null,
+      "furtherMathematics": "unknown",
+      "furtherMathematicsNote": null,
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "admissionsTestsNote": null,
+      "interviews": "not-stated",
+      "interviewsNote": null,
+      "internationalNotes": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "applicationDeadline": null,
+      "provenance": {
+        "verificationStatus": "demo",
+        "identityVerification": "official-page",
+        "identityNote": null,
+        "officialUrl": "https://www.reading.ac.uk",
+        "sourceUrl": null,
+        "sourceTitle": null,
+        "lastVerified": null,
+        "sources": []
+      }
+    },
+    "verificationStatus": "demo"
+  },
+  {
     "id": "exeter",
     "slug": "exeter",
     "name": "University of Exeter",

@@ -46736,6 +46736,2287 @@
       }
     },
     {
+      "slug": "liverpool-physiotherapy-bsc",
+      "universityId": "liverpool",
+      "name": "Physiotherapy",
+      "subjectCategory": "physiotherapy",
+      "subjectSubcategory": "physiotherapy",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B160",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is the 2027 course page: “Start date: 27 September 2027”, “13 January 2027” deadline.",
+      "rawRequirementText": "A level: AAB. GCSE: A minimum of five GCSEs at grade 9-5 (A*-B) including maths, English language and a science. Where a science has been taken at A level (Chemistry, Biology, Geology or Physics), a pass in the Science practical of each subject will be required.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "AAB",
+          "required": [],
+          "recommended": [],
+          "rawText": "A level: AAB"
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“NHS Values will be assessed in all areas of an application including UCAS Personal Statement and at interview.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Up to a two-grade reduction for eligible applicants; no specific grades printed."
+      },
+      "gcseRequirements": "A minimum of five GCSEs at grade 9-5 (A*-B) including maths, English language and a science.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "No A-level subject is required. A pass in the practical element of any A-level science taken is required. T Level in Health accepted at Distinction with an A in the core. DEADLINE: 13 January 2027 (UK).",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.liverpool.ac.uk/courses/physiotherapy-bsc-hons/2027",
+        "sourceUrl": "https://www.liverpool.ac.uk/courses/physiotherapy-bsc-hons/2027",
+        "sourceTitle": "Physiotherapy BSc (Hons) | Courses | University of Liverpool",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "reading-physician-associate-mpas",
+      "universityId": "reading",
+      "name": "Physician Associate Studies",
+      "subjectCategory": "physician-associate",
+      "subjectSubcategory": "physician-associate",
+      "degreeType": "Other",
+      "awardLabel": "MPAS",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "BB96",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is the 2027/28 tab of Reading’s course page (“MPAS Physician Studies Associate - 2027/28”).",
+      "rawRequirementText": "A level offer: ABB including Biology and Chemistry. GCSE: Mathematics B (5). As part of the application process for this programme, you will be required to attend an interview.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "ABB",
+          "required": [
+            "Biology",
+            "Chemistry"
+          ],
+          "recommended": [],
+          "rawText": "ABB including Biology and Chemistry"
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“As part of the application process for this programme, you will be required to attend an interview.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Reading says it makes contextual offers for all courses; no specific grades are printed on this page."
+      },
+      "gcseRequirements": "Mathematics B (5).",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "Years 3 and 4 align with the MSc Physician Associate course, with about 1,600 placement hours. The university notes some 2027/28 details are still being finalised.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.reading.ac.uk/ready-to-study/study/subject-area/medical-sciences-ug/mpas-physician-associate-studies.aspx",
+        "sourceUrl": "https://www.reading.ac.uk/ready-to-study/study/subject-area/medical-sciences-ug/mpas-physician-associate-studies.aspx",
+        "sourceTitle": "MPAS Physician Studies Associate - 2027/28",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "birmingham-nursing-adult-bnurs",
+      "universityId": "birmingham",
+      "name": "Nursing (Adult)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-adult",
+      "degreeType": "Other",
+      "awardLabel": "BNurs",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B703",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Start date September 2027” and “Application deadline for September 2027 entry”.",
+      "rawRequirementText": "A Level: BBB. You must also meet in full the GCSE entry requirements. Preferred subjects and grades: Biology, Psychology or Sociology A level, and two others. General Studies not accepted.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "BBB",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "rawText": "BBB. You must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Contextual Offer: BBC you must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Pathways to Birmingham",
+          "gradeProfile": "BCC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Pathways to Birmingham: BCC you must also meet in full the GCSE entry requirements."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Contextual offer BBC (one grade lower than standard), applied automatically if eligible; Pathways to Birmingham BCC. GCSE requirements must still be met in full."
+      },
+      "gcseRequirements": "Five GCSEs at grade C/4 or above which must include English, Mathematics and a Science subject. Level 2 equivalents such as BTEC and Key Skills are not accepted. You must meet in full both the GCSE and Level 3 entry requirements.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "PREFERRED, NOT REQUIRED: Biology, Psychology or Sociology A-level, and two others; Welsh Baccalaureate at grade B can substitute one A-level. General Studies is not accepted. DEADLINE: 13 January 2027, 18:00 GMT, for September 2027 entry. NHS Learning Support Fund: at least £5,000 a year for eligible nursing students.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-adult",
+        "sourceUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-adult",
+        "sourceTitle": "Nursing (Adult) BNurs - University of Birmingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "birmingham-nursing-child-bnurs",
+      "universityId": "birmingham",
+      "name": "Nursing (Child)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-child",
+      "degreeType": "Other",
+      "awardLabel": "BNurs",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B702",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Start date September 2027” and “Application deadline for September 2027 entry”.",
+      "rawRequirementText": "A Level: BBB. You must also meet in full the GCSE entry requirements. Preferred subjects and grades: Biology, Psychology or Sociology A level, and two others. General Studies not accepted.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "BBB",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "rawText": "BBB. You must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Contextual Offer: BBC you must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Pathways to Birmingham",
+          "gradeProfile": "BCC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Pathways to Birmingham: BCC you must also meet in full the GCSE entry requirements."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Contextual offer BBC (one grade lower than standard), applied automatically if eligible; Pathways to Birmingham BCC. GCSE requirements must still be met in full."
+      },
+      "gcseRequirements": "Five GCSEs at grade C/4 or above which must include English, Mathematics and a Science subject. Level 2 equivalents such as BTEC and Key Skills are not accepted. You must meet in full both the GCSE and Level 3 entry requirements.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "PREFERRED, NOT REQUIRED: Biology, Psychology or Sociology A-level, and two others; Welsh Baccalaureate at grade B can substitute one A-level. General Studies is not accepted. DEADLINE: 13 January 2027, 18:00 GMT, for September 2027 entry. NHS Learning Support Fund: at least £5,000 a year for eligible nursing students.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-child",
+        "sourceUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-child",
+        "sourceTitle": "Nursing (Child) BNurs - University of Birmingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "birmingham-nursing-mental-health-bnurs",
+      "universityId": "birmingham",
+      "name": "Nursing (Mental Health)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-mental-health",
+      "degreeType": "Other",
+      "awardLabel": "BNurs",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B704",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Start date September 2027” and “Application deadline for September 2027 entry”.",
+      "rawRequirementText": "A Level: BBB. You must also meet in full the GCSE entry requirements. Preferred subjects and grades: Biology, Psychology or Sociology A level, and two others. General Studies not accepted.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "BBB",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "rawText": "BBB. You must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Contextual Offer: BBC you must also meet in full the GCSE entry requirements."
+        },
+        {
+          "label": "Pathways to Birmingham",
+          "gradeProfile": "BCC",
+          "required": [],
+          "recommended": [
+            "Biology",
+            "Psychology",
+            "Sociology"
+          ],
+          "isContextual": true,
+          "rawText": "Pathways to Birmingham: BCC you must also meet in full the GCSE entry requirements."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Contextual offer BBC (one grade lower than standard), applied automatically if eligible; Pathways to Birmingham BCC. GCSE requirements must still be met in full."
+      },
+      "gcseRequirements": "Five GCSEs at grade C/4 or above which must include English, Mathematics and a Science subject. Level 2 equivalents such as BTEC and Key Skills are not accepted. You must meet in full both the GCSE and Level 3 entry requirements.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "PREFERRED, NOT REQUIRED: Biology, Psychology or Sociology A-level, and two others; Welsh Baccalaureate at grade B can substitute one A-level. General Studies is not accepted. DEADLINE: 13 January 2027, 18:00 GMT, for September 2027 entry. NHS Learning Support Fund: at least £5,000 a year for eligible nursing students.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-mental-health",
+        "sourceUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/nursing-bnurs-mental-health",
+        "sourceTitle": "Nursing (Mental Health) BNurs - University of Birmingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "nottingham-nursing-adult-bsc",
+      "universityId": "nottingham",
+      "name": "Nursing (Adult)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-adult",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B740",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "“The entrance requirements listed apply to 2027 entry.”",
+      "rawRequirementText": "A levels: BBB. GCSEs: English and maths at grade 4 (C) or above.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A levels",
+          "gradeProfile": "BBB",
+          "required": [],
+          "recommended": [],
+          "rawText": "A levels BBB"
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“An interview is mandatory, in line with our professional and regulatory body requirements.” All offers are also subject to health screening and DBS clearance.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Nottingham says its standard contextual offer is usually one grade lower and its enhanced contextual offer usually two grades lower, for Home applicants meeting its criteria. No specific reduced offer is printed."
+      },
+      "gcseRequirements": "English and maths at grade 4 (C) or above.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "ADDITIONAL QUALIFICATIONS OFFER REDUCTION: a grade A in an EPQ, Core Maths, IB Extended Essay or additional AS level gives a one-grade-lower offer (additional rules apply). Health screening, an occupational health assessment and a new DBS check are required.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nursing-Adult-BSc-Hons.html",
+        "sourceUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Nursing-Adult-BSc-Hons.html",
+        "sourceTitle": "Nursing (Adult) BSc (Hons) | University of Nottingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "southampton-nursing-adult-bsc",
+      "universityId": "southampton",
+      "name": "Nursing (Adult)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-adult",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B745",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The entry requirements are headed “For Academic year 202728”.",
+      "rawRequirementText": "A-levels: BBC. Offers typically exclude General Studies and Critical Thinking. Preferably including a science or social science subject.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A-levels",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "rawText": "A-levels BBC. Preferably including a science or social science subject."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“Shortlisted candidates will be invited to an interview.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Southampton says applicants highlighted by its contextual data will be made an offer lower than the typical offer; no specific grades are printed on this page."
+      },
+      "gcseRequirements": "GCSE English language (or GCSE English), Mathematics and Science at minimum grade 4/C, if not offered at a level 3 qualification. Functional Skills Level 2 Pass in English and Maths can be considered case by case.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "A science or social science subject is preferred, not required. Offers typically exclude General Studies and Critical Thinking. The MNurs combined-field degrees are separate courses.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc",
+        "sourceUrl": "https://www.southampton.ac.uk/courses/nursing-adult-degree-bsc",
+        "sourceTitle": "Adult Nursing Degree | BSc | University of Southampton",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "kcl-nursing-adult-bsc",
+      "universityId": "kcl",
+      "name": "Nursing with Registration as an Adult Nurse",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-adult",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B740",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The course page gives “Start date: September 2027”.",
+      "rawRequirementText": "Required grades: BBC. Required subjects: No subject requirements. GCSE requirements: Five GCSEs at grade 4/C including English Language, Mathematics and Science.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Required grades",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "rawText": "Required grades: BBC."
+        },
+        {
+          "label": "Contextual A-level information",
+          "gradeProfile": "BCC",
+          "required": [],
+          "recommended": [],
+          "isContextual": true,
+          "rawText": "Contextual A-Level Information. Required grades: BCC."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "Interviews are conducted remotely; interviewers assess a range of values and attributes, and communication skills. Offers are made only after an interview.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "BCC."
+      },
+      "gcseRequirements": "Five GCSEs at grade 4/C including English Language, Mathematics and Science.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EXCLUDED SUBJECTS: A-level General Studies, Critical Thinking, Thinking Skills and Global Perspectives are not accepted. EPQ: “We do not consider the EPQ at any point of the assessment process.” A pass in the practical endorsement is required in all science A-levels taken in England. Occupational Health clearance is required of offer holders.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc",
+        "sourceUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/entry-requirements",
+        "sourceTitle": "Nursing with Registration as an Adult Nurse - Entry Requirements - Nursing with Registration as an Adult Nurse BSc",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "kcl-nursing-mental-health-bsc",
+      "universityId": "kcl",
+      "name": "Nursing with Registration as a Mental Health Nurse",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-mental-health",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B760",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The course page gives “Start date: September 2027”.",
+      "rawRequirementText": "Required grades: BBC. Required subjects: No subject requirements. GCSE requirements: Five GCSEs at grade 4/C including English Language, Mathematics and Science.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Required grades",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "rawText": "Required grades: BBC."
+        },
+        {
+          "label": "Contextual A-level information",
+          "gradeProfile": "BCC",
+          "required": [],
+          "recommended": [],
+          "isContextual": true,
+          "rawText": "Contextual A-Level Information. Required grades: BCC."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "Interviews are conducted remotely; interviewers assess a range of values and attributes, and communication skills. Offers are made only after an interview.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "BCC."
+      },
+      "gcseRequirements": "Five GCSEs at grade 4/C including English Language, Mathematics and Science.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EXCLUDED SUBJECTS: A-level General Studies, Critical Thinking, Thinking Skills and Global Perspectives are not accepted. EPQ: “We do not consider the EPQ at any point of the assessment process.” A pass in the practical endorsement is required in all science A-levels taken in England. Occupational Health clearance is required of offer holders.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-bsc",
+        "sourceUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-a-mental-health-nurse-bsc/entry-requirements",
+        "sourceTitle": "Nursing with Registration as a Mental Health Nurse - Entry Requirements - Nursing with Registration as a Mental Health Nurse BSc",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "keele-nursing-adult-bsc",
+      "universityId": "keele",
+      "name": "Nursing (Adult)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-adult",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B740",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page carries “Year of entry 2027”, with the earlier 2026 course on a separate page.",
+      "rawRequirementText": "A Level: BBC. BBC in three A Levels. Contextual Offer: CCC in three A Levels. You will also need: 4 / C in GCSE Maths or Level 2 Functional Skills Maths, plus an English language qualification.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "rawText": "BBC in three A Levels."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "CCC",
+          "required": [],
+          "recommended": [],
+          "isContextual": true,
+          "rawText": "Contextual Offer: CCC in three A Levels."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“The UCAS application is scored. Shortlisted candidates will be invited to interview. This can be either in person or remotely as appropriate.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "CCC in three A Levels."
+      },
+      "gcseRequirements": "4 / C in GCSE Maths or Level 2 Functional Skills Maths, plus an English language qualification.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "Offers are subject to satisfactory references, occupational health clearance and meeting NMC literacy, numeracy and digital literacy standards.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/adultnursing/",
+        "sourceUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/adultnursing/",
+        "sourceTitle": "Nursing (Adult) - Keele University",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "keele-nursing-mental-health-bsc",
+      "universityId": "keele",
+      "name": "Nursing (Mental Health)",
+      "subjectCategory": "nursing",
+      "subjectSubcategory": "nursing-mental-health",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B760",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page carries “Year of entry 2027”, with the earlier 2026 course on a separate page.",
+      "rawRequirementText": "A Level: BBC. BBC in three A Levels. Contextual Offer: CCC in three A Levels. You will also need: 4 / C in GCSE Maths or Level 2 Functional Skills Maths, plus an English language qualification.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "rawText": "BBC in three A Levels."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "CCC",
+          "required": [],
+          "recommended": [],
+          "isContextual": true,
+          "rawText": "Contextual Offer: CCC in three A Levels."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“The UCAS application is scored. Shortlisted candidates will be invited to interview. This can be either in person or remotely as appropriate.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "CCC in three A Levels."
+      },
+      "gcseRequirements": "4 / C in GCSE Maths or Level 2 Functional Skills Maths, plus an English language qualification.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "Offers are subject to satisfactory references, occupational health clearance and meeting NMC literacy, numeracy and digital literacy standards.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/mentalhealthnursing/",
+        "sourceUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/mentalhealthnursing/",
+        "sourceTitle": "Nursing (Mental Health) - Keele University",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "kcl-biomedical-science-bsc",
+      "universityId": "kcl",
+      "name": "Biomedical Science",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "BC99",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The course page gives “Start date: September 2027”.",
+      "rawRequirementText": "Required subjects: A-level (or equivalent) grade A in Biology and Chemistry. Required grades: AAA. Must include grade A in Biology and Chemistry.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Required grades",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ],
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "rawText": "Required grades: AAA. Must include grade A in Biology and Chemistry."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EXCLUDED SUBJECTS: A-level General Studies, Critical Thinking, Thinking Skills and Global Perspectives are not accepted. EPQ: “We do not consider the EPQ at any point of the assessment process.” A pass in the practical endorsement is required in all science A-levels taken in England. Duration: three years, or four with a year abroad or extra-mural year.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc",
+        "sourceUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/biomedical-science-bsc/entry-requirements",
+        "sourceTitle": "Biomedical Science - Entry Requirements - Biomedical Science BSc | King’s College London",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "nottingham-biomedical-sciences-bsc",
+      "universityId": "nottingham",
+      "name": "Biomedical Sciences",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B930",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "“The entrance requirements listed apply to 2027 entry.”",
+      "rawRequirementText": "AAB-ABB at A level including biology/human biology and a second science. Two science subjects, one of which must be biology/human biology. Your second science subject can be from chemistry, electronics, geography, geology, maths, computer science, statistics, PE, physics, or psychology.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A levels",
+          "gradeProfile": "AAB-ABB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Human Biology"
+              ],
+              "minimumGrade": null,
+              "description": "Biology or human biology."
+            },
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Chemistry",
+                "Electronics",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Computer Science",
+                "Statistics",
+                "Physical Education",
+                "Physics",
+                "Psychology"
+              ],
+              "minimumGrade": null,
+              "description": "A second science subject from Nottingham’s list."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Nottingham publishes this offer as a range, “AAB-ABB”, and says lower offers are made to applicants taking three science A levels “as listed below”; which grades you are asked for is not stated on the page."
+            }
+          ],
+          "rawText": "AAB-ABB at A level including biology/human biology and a second science"
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Nottingham says its standard contextual offer is usually one grade lower and its enhanced contextual offer usually two grades lower than the advertised requirements, for Home applicants who meet its criteria. No specific reduced offer is printed."
+      },
+      "gcseRequirements": "GCSE English and maths at grade 4.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "ADDITIONAL QUALIFICATIONS OFFER REDUCTION: a grade A in an EPQ, Core Maths, IB Extended Essay or an additional AS level gives a one-grade-lower offer (additional eligibility rules apply). A foundation route, Science with Foundation Year, is a separate course.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-BSc-Hons.html",
+        "sourceUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Biomedical-Sciences-BSc-Hons.html",
+        "sourceTitle": "Biomedical Sciences BSc (Hons) | University of Nottingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "sheffield-biomedical-science-bsc",
+      "universityId": "sheffield",
+      "name": "Biomedical Science",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B900",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is headed “2027-28 entry”.",
+      "rawRequirementText": "AAB including two science subjects. Science subjects include Biology/Human Biology, Chemistry, Maths, Further Maths, Physics, Psychology or Geography. Neither Biology and Human Biology, nor Maths and Further Maths are accepted in combination as the two sciences.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard offer",
+          "gradeProfile": "AAB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Human Biology",
+                "Chemistry",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Geography"
+              ],
+              "grade": "B",
+              "count": 2,
+              "description": "Two science subjects: Biology/Human Biology, Chemistry, Maths, Further Maths, Physics, Psychology or Geography."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Biology and Human Biology do not count together as the two sciences, nor do Maths and Further Maths."
+            }
+          ],
+          "rawText": "AAB including two science subjects"
+        },
+        {
+          "label": "Access Sheffield offer",
+          "gradeProfile": "ABB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Human Biology",
+                "Chemistry",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Geography"
+              ],
+              "grade": "B",
+              "count": 2,
+              "description": "Two science subjects: Biology/Human Biology, Chemistry, Maths, Further Maths, Physics, Psychology or Geography."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Biology and Human Biology do not count together as the two sciences, nor do Maths and Further Maths."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "ABB including two science subjects"
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "ABB including two science subjects, through Access Sheffield."
+      },
+      "gcseRequirements": "GCSE Maths grade 4/C.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "FOURTH QUALIFICATION: ABB including two science subjects plus B in the EPQ, or plus B in Core Maths, is also offered; not checked against your grades. A 4-year version, UCAS B909, is a separate course.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc",
+        "sourceUrl": "https://www.sheffield.ac.uk/undergraduate/courses/2027/biomedical-science-bsc",
+        "sourceTitle": "Biomedical Science BSc | Undergraduate study | The University of Sheffield",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "southampton-biomedical-sciences-bsc",
+      "universityId": "southampton",
+      "name": "Biomedical Sciences",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B940",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The entry requirements are headed “For Academic year 202728”.",
+      "rawRequirementText": "ABB including Biology or Chemistry and one further science subject. A level science subjects considered include Biology, Chemistry, Physics, Mathematics, Electronics, Computer Science, Psychology, Statistics, Environmental Science, Environmental Studies, Geography and Geology.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A-levels",
+          "gradeProfile": "ABB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "minimumGrade": null,
+              "description": "Biology or Chemistry."
+            },
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Chemistry",
+                "Physics",
+                "Mathematics",
+                "Electronics",
+                "Computer Science",
+                "Psychology",
+                "Statistics",
+                "Environmental Science",
+                "Environmental Studies",
+                "Geography",
+                "Geology"
+              ],
+              "grade": "B",
+              "count": 2,
+              "description": "Biology or Chemistry plus one further science subject from Southampton’s list."
+            }
+          ],
+          "rawText": "ABB including Biology or Chemistry and one further science subject."
+        },
+        {
+          "label": "A-levels contextual offer",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "minimumGrade": null,
+              "description": "Biology or Chemistry."
+            },
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Chemistry",
+                "Physics",
+                "Mathematics",
+                "Electronics",
+                "Computer Science",
+                "Psychology",
+                "Statistics",
+                "Environmental Science",
+                "Environmental Studies",
+                "Geography",
+                "Geology"
+              ],
+              "grade": "C",
+              "count": 2,
+              "description": "Biology or Chemistry plus one further science subject from Southampton’s list."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Applicants who are highlighted in this way will be made an offer which is lower than the typical offer for that programme: Grades BBC"
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Grades BBC."
+      },
+      "gcseRequirements": "Applicants must hold GCSE English Language (or GCSE English), Mathematics and Science at minimum grade C/4.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EPQ: with an EPQ in addition to three A-levels the offer is “BBB including Biology or Chemistry and one further science subject, and grade A in the EPQ” (not checked against your grades). Offers typically exclude General Studies and Critical Thinking.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc",
+        "sourceUrl": "https://www.southampton.ac.uk/courses/biomedical-sciences-degree-bsc",
+        "sourceTitle": "Biomedical Sciences (Hons) | BSc | University of Southampton",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "keele-biomedical-science-bsc",
+      "universityId": "keele",
+      "name": "Biomedical Science",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc",
+      "durationYears": 3,
+      "durationYearsMax": 4,
+      "courseCode": "C900",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page carries “Year of entry 2027”, with the earlier 2026 course on a separate page.",
+      "rawRequirementText": "ABB in three A Levels including B in two Science subjects from the Keele Defined Sciences List. Contextual Offer: BBC in three A Levels including B in two Science subjects from the Keele Defined Sciences List.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "ABB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Chemistry",
+                "Computer Science",
+                "Design and Technology",
+                "Electronics",
+                "Environmental Science",
+                "Further Mathematics",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Physical Education",
+                "Physics",
+                "Psychology",
+                "Statistics",
+                "Information Technology"
+              ],
+              "grade": "B",
+              "count": 2,
+              "description": "B in two science subjects from the Keele Defined Sciences List."
+            }
+          ],
+          "rawText": "ABB in three A Levels including B in two Science subjects from the Keele Defined Sciences List."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBC",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "min-count-at-grade",
+              "subjects": [
+                "Biology",
+                "Chemistry",
+                "Computer Science",
+                "Design and Technology",
+                "Electronics",
+                "Environmental Science",
+                "Further Mathematics",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Physical Education",
+                "Physics",
+                "Psychology",
+                "Statistics",
+                "Information Technology"
+              ],
+              "grade": "B",
+              "count": 2,
+              "description": "B in two science subjects from the Keele Defined Sciences List."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Contextual Offer: BBC in three A Levels including B in two Science subjects from the Keele Defined Sciences List."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "not-required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "BBC in three A Levels including B in two Science subjects from the Keele Defined Sciences List."
+      },
+      "gcseRequirements": "4 / C in GCSE Maths or Level 2 Functional Skills Maths, plus an English language qualification.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "THE KEELE DEFINED SCIENCES LIST, read on Keele’s own page for 2027 entry, also includes Applied ICT, Built Environment, Digital Technology, Environmental Management, Environmental Technology, Information and Communication Technology, Life and Health Sciences, Marine Science, Nutrition and Food Science, Software Systems Development, Sport and Physical Education and Technology and Design; those subjects are not in the A-level subject list used for checking here.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/biomedicalscience/",
+        "sourceUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/biomedicalscience/",
+        "sourceTitle": "Biomedical Science - Keele University",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "surrey-biomedical-science-bsc",
+      "universityId": "surrey",
+      "name": "Biomedical Science",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B900",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is titled “2027 entry” with a September 2027 start.",
+      "rawRequirementText": "BSc (Hons): ABB-BBB. Required subjects: Biology or Chemistry and a second science or mathematics subject. A-level General Studies and A-level Critical Thinking are not accepted.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A-level (BSc Hons)",
+          "gradeProfile": "ABB-BBB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "minimumGrade": null,
+              "description": "Biology or Chemistry."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Surrey publishes this offer as a range, “ABB-BBB”, and requires a second science or mathematics subject without listing which ones count."
+            }
+          ],
+          "rawText": "BSc (Hons): ABB-BBB. Required subjects: Biology or Chemistry and a second science or mathematics subject."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Surrey says eligible applicants may receive a one-grade reduction; the foundation-year route is for contextual applicants only. No specific reduced offer is printed."
+      },
+      "gcseRequirements": "GCSE or equivalent: English Language and Mathematics at grade 4 (C).",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "SEVERAL OPTIONS: this is the three-year BSc. The MSci (AAB), the placement versions and the foundation year are separate options not recorded here. IBMS-accredited. Applicants taking the Science Practical Endorsement are expected to pass.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.surrey.ac.uk/undergraduate/biomedical-science",
+        "sourceUrl": "https://www.surrey.ac.uk/undergraduate/biomedical-science",
+        "sourceTitle": "Biomedical Science BSc (Hons) or MSci (Hons) degree course 2027 entry | University of Surrey",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "qmul-biomedical-sciences-bsc",
+      "universityId": "qmul",
+      "name": "Biomedical Sciences",
+      "subjectCategory": "biomedical-sciences",
+      "subjectSubcategory": "biomedical-sciences",
+      "degreeType": "BSc",
+      "awardLabel": "BSc (Hons)",
+      "durationYears": 3,
+      "durationYearsMax": null,
+      "courseCode": "B990",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page reads “Entry Year: 2027” with a September 2027 start.",
+      "rawRequirementText": "Grades AAB at A-Level. This must include A-Level Biology. A second science subject at A-Level of Chemistry, Maths, Further Maths, Physics or Psychology is also required.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Typical A-level offer",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Biology",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Chemistry",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology"
+              ],
+              "minimumGrade": "A",
+              "description": "A second science subject: Chemistry, Maths, Further Maths, Physics or Psychology."
+            }
+          ],
+          "rawText": "Grades AAB at A-Level. This must include A-Level Biology. A second science subject at A-Level of Chemistry, Maths, Further Maths, Physics or Psychology is also required."
+        },
+        {
+          "label": "Standard contextual offer",
+          "gradeProfile": "BBB",
+          "required": [
+            "Biology"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Chemistry",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Life and Health Sciences"
+              ],
+              "minimumGrade": null,
+              "description": "One further science subject from Chemistry, Life and Health Sciences, Maths, Further Maths, Physics or Psychology."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Our standard contextual offer: BBB including Biology and one further science subject from Chemistry, Life and Health Sciences, Maths, Further Maths, Physics or Psychology at A-Level."
+        },
+        {
+          "label": "Enhanced contextual offer",
+          "gradeProfile": "BBC",
+          "required": [
+            [
+              "Biology",
+              "B"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Chemistry",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Life and Health Sciences"
+              ],
+              "minimumGrade": "B",
+              "description": "B in one further science subject from Chemistry, Life and Health Sciences, Maths, Further Maths, Physics or Psychology."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Our enhanced contextual offer: BBC including B in Biology and B in one further science subject from Chemistry, Life and Health Sciences, Maths, Further Maths, Physics or Psychology at A-Level."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": null,
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Standard contextual offer BBB; enhanced contextual offer BBC; each with Biology and one further science."
+      },
+      "gcseRequirements": "Both GCSE English and Maths at grade C or 4 or an acceptable equivalent will be required.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "The four-year version with a foundation year, and other Biomedical Sciences options on the page, are separate courses and not recorded here.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-sciences/",
+        "sourceUrl": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/biomedical-sciences/",
+        "sourceTitle": "Biomedical Sciences - Queen Mary University of London",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "kcl-pharmacy-mpharm",
+      "universityId": "kcl",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The course page gives “Start date: September 2027”.",
+      "rawRequirementText": "Required subjects: A-level (or equivalent) grade A in Chemistry and grade A in one of Biology, Mathematics or Physics. Required grades: AAA. Must include grade A in Chemistry and grade A in one of Biology, Mathematics or Physics.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Required grades",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": "A",
+              "description": "Grade A in one of Biology, Mathematics or Physics."
+            }
+          ],
+          "rawText": "Required grades: AAA. Must include grade A in Chemistry and grade A in one of Biology, Mathematics or Physics."
+        },
+        {
+          "label": "Contextual A-level information",
+          "gradeProfile": "AAC",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": "A",
+              "description": "Grade A in one of Biology, Mathematics or Physics."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Contextual A-Level Information. Required grades: AAC. Must include grade A in Chemistry and grade A in one of Biology, Mathematics or Physics."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "Interviews are an essential part of the assessment process: interviewers assess communication skills, explore general social and ethical issues, and the interviewee’s general suitability for the programme and as a health professional. King’s operates a “fit-to-sit” policy for interviews.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "AAC, still with grade A in Chemistry and grade A in one of Biology, Mathematics or Physics."
+      },
+      "gcseRequirements": "GCSE grade 6/B in both English Language and Mathematics is required.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EXCLUDED SUBJECTS: A-level General Studies, Critical Thinking, Thinking Skills and Global Perspectives are not accepted as one of the A-levels. EPQ: “We do not consider the EPQ at any point of the assessment process.” A pass in the practical endorsement is required in all science A-levels taken in England.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm",
+        "sourceUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/pharmacy-mpharm/entry-requirements",
+        "sourceTitle": "Pharmacy - Entry Requirements - Pharmacy MPharm | King’s College London",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "keele-pharmacy-mpharm",
+      "universityId": "keele",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page carries “Year of entry 2027”, with the earlier 2026 course on a separate page.",
+      "rawRequirementText": "A Level: ABB. ABB in three A Levels including B in Biology or Chemistry. Contextual Offer: BBB in three A Levels including B in Biology or Chemistry.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A level",
+          "gradeProfile": "ABB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "minimumGrade": "B",
+              "description": "B in Biology or Chemistry."
+            }
+          ],
+          "rawText": "ABB in three A Levels including B in Biology or Chemistry."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBB",
+          "required": [],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Chemistry"
+              ],
+              "minimumGrade": "B",
+              "description": "B in Biology or Chemistry."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "Contextual Offer: BBB in three A Levels including B in Biology or Chemistry."
+        }
+      ],
+      "mathematics": "not-required",
+      "physics": "not-required",
+      "chemistry": "recommended",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“Shortlisted candidates will be invited to attend an interview.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "BBB in three A Levels including B in Biology or Chemistry."
+      },
+      "gcseRequirements": "6 / B in GCSE Maths, plus an English language qualification.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "PLACEMENTS: about 30 weeks of placements in community, primary care and hospital settings across the four years. Applicants complete health checks and an enhanced DBS check.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/pharmacy/",
+        "sourceUrl": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/pharmacy/",
+        "sourceTitle": "Pharmacy - Keele University",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "liverpool-pharmacy-mpharm",
+      "universityId": "liverpool",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm (Hons)",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Apply by: 13 January 2027” and “Starts on: 27 September 2027”.",
+      "rawRequirementText": "AAB-ABB including Chemistry and either Biology or Maths, and one further A level excluding General Studies/Critical Thinking not accepted. No applicant will be accepted with lower than a Grade B in Chemistry.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A levels",
+          "gradeProfile": "AAB-ABB",
+          "required": [
+            [
+              "Chemistry",
+              "B"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics"
+              ],
+              "minimumGrade": null,
+              "description": "Chemistry together with either Biology or Maths."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Liverpool publishes this offer as a range, “AAB-ABB”; which grades you are asked for is not stated on the page. No applicant is accepted with lower than a Grade B in Chemistry."
+            }
+          ],
+          "rawText": "AAB-ABB including Chemistry and either Biology or Maths, and one further A level."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "not-stated",
+      "interviewNote": "The course page does not describe an interview.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Standard contextual offer: one grade lower; enhanced contextual offer: two grades lower, “usually”. No specific reduced offer is printed for this course."
+      },
+      "gcseRequirements": "6 GCSE subjects at Grade 6 or above (A*-B) including English Language, Mathematics and two Sciences from Biology, Chemistry, Physics, Core Science, Additional Science and Dual Science. Standalone English Literature is not accepted in lieu of English Language. Applied GCSEs will not be considered.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "EPQ: “For this course, the offer is ABB from A levels, with A in the EPQ.” Resits are considered with at least BBB at the first attempt. T levels are not accepted. A foundation year, Preparation for Pharmacy, is a separate course.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.liverpool.ac.uk/courses/pharmacy-mpharm",
+        "sourceUrl": "https://www.liverpool.ac.uk/courses/pharmacy-mpharm",
+        "sourceTitle": "Pharmacy MPharm (Hons) | Courses | University of Liverpool",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "nottingham-pharmacy-mpharm",
+      "universityId": "nottingham",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm (Hons)",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "“The entrance requirements listed apply to 2027 entry.” September 2027 start.",
+      "rawRequirementText": "AAA including chemistry and at least one further science A level from biology, maths, further maths or physics. A pass is required in the practical element of science subjects if assessed separately. The third A level can be any subject apart from the excluded subjects.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A levels",
+          "gradeProfile": "AAA",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": "A",
+              "description": "At least one further science: biology, maths, further maths or physics."
+            }
+          ],
+          "rawText": "AAA including chemistry and at least one further science A level from biology, maths, further maths or physics."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "A multi-mini interview (MMI): a series of short interviews of about five minutes each on communication, interest in pharmacy, scenario-based ethics and professional values, and understanding of how medicines work.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "Nottingham says its standard contextual offer is usually one grade lower and its enhanced contextual offer usually two grades lower than the advertised requirements, for Home applicants who meet its criteria. No specific reduced offer is printed for this course."
+      },
+      "gcseRequirements": "B/6 in mathematics and B/5 in English.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "AGE: at least 18 by the end of the calendar year you start, for the placements. Applicants are held to the Standards for Pharmacy Professionals from the first day.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacy-MPharm.html",
+        "sourceUrl": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Pharmacy-MPharm.html",
+        "sourceTitle": "Pharmacy MPharm (Hons) | University of Nottingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "manchester-pharmacy-mpharm",
+      "universityId": "manchester",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is titled “MPharm Pharmacy (2027 entry)” and gives “Year of entry: 2027”.",
+      "rawRequirementText": "AAB including Chemistry, either Mathematics or Biology, and one further rigorous academic subject. We do not accept grade equivalents such as ABC.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "A-level",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Mathematics",
+                "Biology"
+              ],
+              "minimumGrade": "A",
+              "description": "Chemistry plus either Mathematics or Biology."
+            }
+          ],
+          "rawText": "AAB including Chemistry, either Mathematics or Biology, and one further rigorous academic subject."
+        },
+        {
+          "label": "A-level contextual offer",
+          "gradeProfile": "ABB",
+          "required": [
+            "Chemistry"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics"
+              ],
+              "minimumGrade": null,
+              "description": "Chemistry plus either Biology or Mathematics."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "ABB including Chemistry, either Biology or Mathematics, and one further rigorous academic subject."
+        },
+        {
+          "label": "Care experienced/sanctuary/carer offer",
+          "gradeProfile": "BBB",
+          "required": [
+            "Chemistry"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics"
+              ],
+              "minimumGrade": null,
+              "description": "Chemistry plus either Biology or Mathematics."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "BBB, including Chemistry, either Biology or Mathematics, and one further rigorous academic subject."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "not-required",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“Selection for interview is normally based on predicted grades matching the entry requirement (i.e. AAB).” “The specific offer conditions will be based on the assessment of the interviewer.”",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "ABB with the same subject rule, for applicants meeting Manchester’s contextual criteria; BBB for care-experienced, sanctuary or carer applicants."
+      },
+      "gcseRequirements": "At least five GCSEs or IGCSEs, four at minimum, including English Language at grade 5/B and Mathematics at grade 6/B. Applicants confirmed as WP+ or WP++ may have an overall GCSE reduction, but no subject below 4/C and Mathematics no lower than 5/B.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "RESITS: considered only with at least BBB at the first attempt; grade equivalents such as ABC are not accepted. A pass in the practical element of any science A-level is required. Overseas applicants attend a Microsoft Teams interview and need an overseas police check.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01695/mpharm-pharmacy/",
+        "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01695/mpharm-pharmacy/",
+        "sourceTitle": "MPharm Pharmacy (2027 entry) | The University of Manchester",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "bath-pharmacy-mpharm",
+      "universityId": "bath",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm (Hons)",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": null,
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page is in Bath’s “Undergraduate study 2027” and reads “4 years, starting in September 2027”.",
+      "rawRequirementText": "AAB in three A levels including Chemistry and one other science or mathematics subject. The second subject can be: Biology or Human Biology; Computer Science; Economics; Environmental Science; Geography; Geology; Mathematics or Further Mathematics; Physics; Psychology; Statistics.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Typical offer",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Human Biology",
+                "Computer Science",
+                "Economics",
+                "Environmental Science",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Statistics"
+              ],
+              "minimumGrade": "A",
+              "description": "One other science or mathematics subject from Bath’s list."
+            }
+          ],
+          "rawText": "AAB in three A levels including Chemistry and one other science or mathematics subject."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "BBB",
+          "required": [
+            [
+              "Chemistry",
+              "B"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Human Biology",
+                "Computer Science",
+                "Economics",
+                "Environmental Science",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Statistics"
+              ],
+              "minimumGrade": "B",
+              "description": "B in one other science or mathematics subject from Bath’s list."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "BBB or ABC in three A levels including B in Chemistry and B in one other science or mathematics subject."
+        },
+        {
+          "label": "Alternative offer",
+          "gradeProfile": "ABB",
+          "required": [
+            [
+              "Chemistry",
+              "B"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Human Biology",
+                "Computer Science",
+                "Economics",
+                "Environmental Science",
+                "Geography",
+                "Geology",
+                "Mathematics",
+                "Further Mathematics",
+                "Physics",
+                "Psychology",
+                "Statistics"
+              ],
+              "minimumGrade": "B",
+              "description": "B in one other science or mathematics subject from Bath’s list."
+            },
+            {
+              "kind": "manual-review",
+              "description": "Bath’s alternative offer also needs one of: grade A in an EPQ or IEPQ; grade B in a Core Mathematics qualification; or grade B in AS level Mathematics or Statistics. None of these is part of your A-level profile, so this offer cannot be checked here."
+            }
+          ],
+          "rawText": "ABB in three A levels including B in Chemistry and B in one other science or mathematics subject plus one of: grade A in an EPQ or IEPQ; grade B in a Core Mathematics qualification; grade B in AS level Mathematics or Statistics (except if you are studying an A level in that subject)."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "“Shortlisted candidates will be invited to attend an interview.” Bath uses a “gathered field” approach: when there are more strong applicants than places, all applications are reviewed together after the deadline. Organic Chemistry and Pharmaceutical Calculation skills are examined as part of any interview.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "BBB or ABC in three A levels including B in Chemistry and B in one other science or mathematics subject. Contextual offers are automatic for eligible applicants."
+      },
+      "gcseRequirements": "GCSE Mathematics grade 4 or C, and GCSE English Language or Literature grade 4 or C (or equivalent from English language category B).",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "UCAS CODE NOT RECORDED: Bath’s page does not print it. DEADLINE: “13 January 2027” (home application deadline). A version delivered at the University of Plymouth, and a five-year version with a preparatory year, are separate courses and not included.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.bath.ac.uk/courses/undergraduate-2027/pharmacy/mpharm-pharmacy/",
+        "sourceUrl": "https://www.bath.ac.uk/courses/undergraduate-2027/pharmacy/mpharm-pharmacy/",
+        "sourceTitle": "Pharmacy MPharm (Hons)",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
+      "slug": "birmingham-pharmacy-mpharm",
+      "universityId": "birmingham",
+      "name": "Pharmacy",
+      "subjectCategory": "pharmacy",
+      "subjectSubcategory": "pharmacy",
+      "degreeType": "MPharm",
+      "awardLabel": "MPharm",
+      "durationYears": 4,
+      "durationYearsMax": null,
+      "courseCode": "B230",
+      "alternativeCourseCodes": [],
+      "applicationYear": "2027",
+      "requirementsPublicationStatus": "published",
+      "latestPublishedYear": null,
+      "cycleNote": "The page gives “Start date September 2027” and “Application deadline for September 2027 entry”.",
+      "rawRequirementText": "AAB including Chemistry and at least one further science at A level from Biology, Mathematics or Physics. Mathematics and Further Mathematics will not be considered as separate subjects at A2. General Studies and Critical Thinking are not accepted.",
+      "minimumEntryStandard": null,
+      "offers": [
+        {
+          "label": "Standard offer",
+          "gradeProfile": "AAB",
+          "required": [
+            [
+              "Chemistry",
+              "A"
+            ]
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": "A",
+              "description": "At least one further science: Biology, Mathematics or Physics."
+            }
+          ],
+          "rawText": "AAB including Chemistry and at least one further science at A level from Biology, Mathematics or Physics."
+        },
+        {
+          "label": "Contextual offer",
+          "gradeProfile": "ABB",
+          "required": [
+            "Chemistry"
+          ],
+          "recommended": [],
+          "constraints": [
+            {
+              "kind": "one-of",
+              "subjects": [
+                "Biology",
+                "Mathematics",
+                "Physics"
+              ],
+              "minimumGrade": null,
+              "description": "At least one further science: Biology, Mathematics or Physics."
+            }
+          ],
+          "isContextual": true,
+          "rawText": "ABB to include Chemistry and at least one further science at A level from Biology, Mathematics or Physics."
+        }
+      ],
+      "mathematics": "recommended",
+      "physics": "recommended",
+      "chemistry": "required",
+      "furtherMathematics": "no-stated-preference",
+      "furtherMathematicsNote": "Further Mathematics is not mentioned as a preference.",
+      "admissionsTest": {
+        "code": "unknown",
+        "name": null,
+        "requirement": "unknown",
+        "modules": [],
+        "moduleNote": null,
+        "details": null,
+        "officialUrl": null,
+        "notes": "No admissions test is mentioned on this course page. That is silence, not a published “no admissions test”."
+      },
+      "interview": "yes",
+      "interviewNote": "Interviews are part of admissions to check that values and behaviours align with the profession and the NHS Constitution. They take place online between November and April and last no longer than 45 minutes.",
+      "contextualOffer": {
+        "availability": "yes",
+        "details": "ABB to include Chemistry and at least one further science from Biology, Mathematics or Physics."
+      },
+      "gcseRequirements": "Grade B/6 in Maths GCSE is required. Maths grade C at AS level may be offered in lieu of the GCSE requirement where appropriate.",
+      "englishLanguageRequirements": null,
+      "internationalNotes": null,
+      "placementOrStudyAbroad": null,
+      "notes": "DEADLINE: 13 January 2027, 18:00 GMT, for September 2027 entry. A BTEC Level 3 National Extended Diploma will not be considered without A level Chemistry. A DBS check and the Excluded Students Database check are required before admission.",
+      "provenance": {
+        "verificationStatus": "verified",
+        "officialUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/mpharm-pharmacy-4-year",
+        "sourceUrl": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/mpharm-pharmacy-4-year",
+        "sourceTitle": "Pharmacy MPharm - University of Birmingham",
+        "lastVerified": "2026-12-01",
+        "sources": []
+      }
+    },
+    {
       "slug": "oxford-physics-mphys",
       "universityId": "oxford",
       "name": "Physics",

@@ -281,6 +281,18 @@ export const dentistryD1Courses: Course[] = [dentD1Birmingham, dentD1Bristol, de
  * research/veterinary-v1.md.
  */
 export const veterinaryV1Courses: Course[] = [vetV1Bristol, vetV1Cambridge, vetV1Edinburgh, vetV1Glasgow, vetV1Liverpool, vetV1Nottingham, vetV1Rvc, vetV1Surrey];
+
+/** Physiotherapy and Physician Associate batch H1: two records verified on 2026-12-01 (research/health-h1.md). */
+export { healthH1Courses };
+
+/** Nursing batch N1: nine pre-registration nursing degrees verified on 2026-12-01 (research/nursing-n1.md). */
+export { nursingN1Courses };
+
+/** Biomedical Sciences batch B1: seven BSc degrees verified on 2026-12-01 (research/biomedical-b1.md). */
+export { biomedicalB1Courses };
+
+/** Pharmacy batch P1: seven MPharm degrees verified on 2026-12-01 (research/pharmacy-p1.md). */
+export { pharmacyP1Courses };
 export * from './taxonomy';
 // Tuition fees are deliberately NOT re-exported here: they are ~280 KB of data used only by the course
 // page and the admin view, and re-exporting them put them in the catalogue chunk every page waits for.
@@ -311,6 +323,10 @@ const seedRows: Course[] = [
   ...batch12MedicineCourses,
   ...dentistryD1Courses,
   ...veterinaryV1Courses,
+  ...healthH1Courses,
+  ...nursingN1Courses,
+  ...biomedicalB1Courses,
+  ...pharmacyP1Courses,
   ...shells2028,
 ];
 
@@ -351,6 +367,10 @@ export const allCoursesWithFixtures: Course[] = [...allCourses, ...testFixtureCo
 export { obsoletePlaceholderIds, supersededIds } from '@/lib/identity';
 export { isPubliclyDiscoverable } from '@/lib/identity-invariant';
 import { isPubliclyDiscoverable } from '@/lib/identity-invariant';
+import { pharmacyP1Courses } from './courses.pharm.p1';
+import { biomedicalB1Courses } from './courses.bio.b1';
+import { nursingN1Courses } from './courses.nurse.n1';
+import { healthH1Courses } from './courses.health.h1';
 
 const superseded = supersededIds(allCourses);
 
