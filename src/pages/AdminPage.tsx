@@ -25,6 +25,7 @@ import {
   FURTHER_MATHS_LABEL,
   FURTHER_MATHS_STATUSES,
   SUBCATEGORIES,
+  SUBJECT_CATEGORIES,
   SUBJECT_STATUSES,
   SUBJECT_STATUS_LABEL,
   VERIFICATION_LABEL,
@@ -938,8 +939,11 @@ function EditorTab() {
             </Field>
             <Field label="Subject area">
               <select className="field" value={draft.category} onChange={(e) => set('category', e.target.value as SubjectCategory)}>
-                <option value="physics">Physics</option>
-                <option value="engineering">Engineering</option>
+                {SUBJECT_CATEGORIES.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.label}
+                  </option>
+                ))}
               </select>
             </Field>
             <Field label="Specialism">

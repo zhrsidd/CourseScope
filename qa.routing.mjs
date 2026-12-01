@@ -24,7 +24,7 @@ const same = (a, b2) => a.length === b2.length && a.every((x, i) => x === b2[i])
   const { ctx, p } = await mk(); await go(p, '/');
   t('#/ is the landing page', (await p.locator('h1').innerText()).replace(/\s+/g, ' ') === 'Find the course. Check the source.', await hash(p));
   t('  …and the address stays #/', (await hash(p)) === '#/');
-  t('  …with the supporting sentence', /CourseScope compares published entry requirements for UK Physics and Engineering degrees\./.test(await p.locator('main').innerText()));
+  t('  …with the supporting sentence', /CourseScope compares the entry requirements UK universities publish for their degrees\./.test(await p.locator('main').innerText()));
   t('  …and the explorer is not rendered there', (await count(p)) === 0);
   await ctx.close();
 }
@@ -97,8 +97,8 @@ for (const [label, h, expect] of legacy) {
 {
   const { ctx, p } = await mk(); await go(p, '/universities');
   const links = await p.$$eval('a', (as) => as.filter((a) => /View courses/.test(a.textContent ?? '')).map((a) => a.getAttribute('href').replace(/^#/, '')));
-  // 28 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1).
-  t('the Universities page has 28 "View courses" links', links.length === 28, `${links.length}`);
+  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
+  t('the Universities page has 30 "View courses" links', links.length === 30, `${links.length}`);
   let ok = 0; const bad = [];
   for (const href of links) {
     await p.goto(`${BASE}/#${href}`, { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
@@ -265,9 +265,9 @@ for (const [label, h, expect] of legacy) {
 /* 9. landing behaviour */
 {
   const { ctx, p } = await mk(); await go(p, '/');
-  for (const bt of await p.getByRole('button', { name: /^Show all \d+ .* subjects$/ }).all()) await bt.click();
-  await p.waitForTimeout(500);
-  const rows = await p.$$eval('.lp-subj', (as) => as.slice(0, 40).map((a) => ({ href: a.getAttribute('href').replace(/^#/, ''), n: parseInt(a.querySelector('.lp-subj-n').childNodes[0].textContent.replace(/,/g, ''), 10), name: a.querySelector('.lp-subj-name').textContent })));
+  await p.waitForSelector('.lp-subj');
+  // Subject tiles (a whole subject) and specialism chips (one specialism, where a subject has several).
+  const rows = await p.$$eval('.lp-subj, .lp-chip:not(.lp-chip-more)', (as) => as.slice(0, 60).map((a) => ({ href: a.getAttribute('href').replace(/^#/, ''), n: parseInt((a.querySelector('.lp-subj-n') ?? a.querySelector('.lp-chip-n')).childNodes[0].textContent.replace(/,/g, ''), 10), name: (a.querySelector('.lp-subj-name') ?? a.querySelector('.lp-chip-name')).textContent })));
   let ok = 0; const bad = [];
   for (const r of rows) {
     await p.goto(`${BASE}/#${r.href}`, { waitUntil: 'networkidle' }); await p.waitForTimeout(200);
@@ -277,7 +277,7 @@ for (const [label, h, expect] of legacy) {
     const real = m2 ? parseInt(m2[1], 10) : total;
     real === r.n ? ok++ : bad.push(`${r.name}: landing ${r.n} vs search ${real}`);
   }
-  t(`every subject row's count equals the number of courses its link opens (${rows.length} rows)`, ok === rows.length && rows.length > 15, bad.join('; ') || 'all equal');
+  t(`every subject tile's and specialism chip's count equals the number of courses its link opens (${rows.length} links)`, ok === rows.length && rows.length > 15, bad.join('; ') || 'all equal');
   await go(p, '/');
   const quote = await p.locator('.lp-feat blockquote').innerText();
   const src = await p.locator('.lp-feat-foot a:not(.btn-secondary)').getAttribute('href');
@@ -288,10 +288,10 @@ for (const [label, h, expect] of legacy) {
   // 586 verified for 2027 = 562 + verified Medicine: four (batch 8), three (batch 9), eight (batches 10-11), three (batch 12)
   // + six verified Dentistry (batch D1) + eight verified Veterinary (batch V1).
   // 6 awaiting = 5 + St Andrews Medicine (batch 9), whose page prints no A-level grades.
-  t('record-state counts are computed (594 / 6 / 562 for this catalogue)', nums.join('/') === '594/6/562', nums.join('/'));
+  t('record-state counts are computed (619 / 6 / 562 for this catalogue)', nums.join('/') === '619/6/562', nums.join('/'));
   await p.getByRole('button', { name: 'View coverage as a table' }).click(); await p.waitForTimeout(400);
-  // 28 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1).
-  t('coverage can be read as a real table', (await p.locator('.lp-table tbody tr').count()) === 28);
+  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
+  t('coverage can be read as a real table', (await p.locator('.lp-table tbody tr').count()) === 30);
   // keyboard (reload so focus starts at the document, as the existing QA does)
   await go(p, '/other'); await go(p, '/'); await p.reload({ waitUntil: 'networkidle' }); await p.waitForTimeout(600);
   await p.evaluate(() => document.activeElement?.blur?.());
@@ -301,9 +301,9 @@ for (const [label, h, expect] of legacy) {
   for (let i = 0; i < 60 && !reached; i++) { await p.keyboard.press('Tab'); reached = await p.evaluate(() => document.activeElement?.classList.contains('lp-subj') ?? false); }
   await p.waitForTimeout(450);
   const tr = await p.evaluate(() => getComputedStyle(document.querySelector('.lp-subj:focus-visible .lp-subj-name')).transform);
-  t('keyboard: Tab reaches the subject rows and focus triggers the same kinetic state as hover', reached && tr !== 'none' && tr !== 'matrix(1, 0, 0, 1, 0, 0)', tr);
+  t('keyboard: Tab reaches the subject tiles and focus triggers the same kinetic state as hover', reached && tr !== 'none' && tr !== 'matrix(1, 0, 0, 1, 0, 0)', tr);
   await p.keyboard.press('Enter'); await p.waitForTimeout(500);
-  t('  …and Enter opens that subject in the explorer', (await hash(p)).startsWith('#/search?subcategory='), await hash(p));
+  t('  …and Enter opens that subject in the explorer', (await hash(p)).startsWith('#/search?category='), await hash(p));
   await ctx.close();
 }
 /* 10. reduced motion */

@@ -29,6 +29,7 @@ import type {
 } from '@/types';
 import type { DuplicateFinding } from '@/types';
 import { course as buildCourse, type OfferSeed, type SubjectSpec } from '@/data/builders';
+import { DEGREE_TYPES as TAXONOMY_DEGREES, SUBJECT_CATEGORIES as TAXONOMY_SUBJECTS } from '@/data/taxonomy';
 import { findDuplicates, normaliseCourseCode } from './identity';
 
 /* ------------------------------------------------------------------ */
@@ -145,8 +146,10 @@ function detectImportDuplicates(
 /* Vocabulary guards — an unknown value is an error, never a default   */
 /* ------------------------------------------------------------------ */
 
-const SUBJECT_CATEGORIES = new Set(['physics', 'engineering']);
-const DEGREE_TYPES = new Set(['BSc', 'BEng', 'BA', 'MPhys', 'MSci', 'MEng', 'MMath', 'Other']);
+// Derived from the taxonomy, so a new subject or award type can never be accepted
+// by the app and refused by the importer (or the reverse).
+const SUBJECT_CATEGORIES = new Set<string>(TAXONOMY_SUBJECTS.map((c) => c.id));
+const DEGREE_TYPES = new Set<string>(TAXONOMY_DEGREES.map((d) => d.id));
 const YEARS = new Set(['2026', '2027', '2028', '2029']);
 const FM_STATUSES = new Set([
   'required',
@@ -163,6 +166,7 @@ const TEST_CODES = new Set([
   'esat',
   'pat',
   'tmua',
+  'ucat',
   'step',
   'mat',
   'tara',

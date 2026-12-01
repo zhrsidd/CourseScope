@@ -39,7 +39,7 @@ export function UniversitiesPage() {
         <p className="label">Catalogue</p>
         <h1>UK universities</h1>
         <p className="pg-sub">
-          Universities in this catalogue offering undergraduate Physics or Engineering courses.
+          Universities in this catalogue, with the courses recorded at each.
           Listed alphabetically unless you choose otherwise; nothing here is ranked by CourseScope.
         </p>
       </header>

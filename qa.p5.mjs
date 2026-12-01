@@ -74,8 +74,8 @@ const PROF = { 'ukcf.profile.v1': JSON.stringify(prof) };
   const sw = await cm.locator('.cm-scroll').evaluate((e) => e.scrollWidth - e.clientWidth);
   t('coverage matrix on a phone needs no sideways scrolling', sw <= 1, `${sw}px`);
   const blocks = await cm.locator('tbody tr').count();
-  // 28 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1).
-  t('  …all universities are still present, one block each', blocks === 28, `${blocks}`);
+  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
+  t('  …all universities are still present, one block each', blocks === 30, `${blocks}`);
   t('  …every shown tile group is labelled with its column', await cm.locator('tbody td:not([data-total="0"])').evaluateAll((c) => c.every((x) => getComputedStyle(x, '::before').content.length > 2)));
   const rowCells = await cm.locator('tbody tr').first().locator('td').count();
   t('  …cells keep column labels for assistive tech (table roles retained)', (await cm.locator('table[role=table]').count()) === 1 && rowCells >= 2);

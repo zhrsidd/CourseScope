@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { Course, University } from '@/types';
 import { useApp } from '@/state/AppContext';
+import { SUBJECT_CATEGORIES } from '@/data/taxonomy';
 import { RankingBadge } from './RankingBadge';
 import { IconHeart } from './ui/icons';
 import { cx } from './ui/primitives';
@@ -8,14 +9,18 @@ import { cx } from './ui/primitives';
 /**
  * One line of the university index. The index answers "which universities are
  * here and what do they offer", so a row carries the name, the place, two
- * counts and the way into the courses. Departments live on the university's own
+ * counts per subject and the way into the courses. Departments live on the university's own
  * page; repeating them for 22 universities adds length, not information.
  */
 export function UniversityRow({ university, courses }: { university: University; courses: Course[] }) {
   const { savedUniversityIds, toggleSavedUniversity } = useApp();
   const saved = savedUniversityIds.includes(university.id);
-  const physics = courses.filter((c) => c.subjectCategory === 'physics').length;
-  const engineering = courses.filter((c) => c.subjectCategory === 'engineering').length;
+  // One count per subject the university has courses in, in the catalogue's subject order.
+  const counts = SUBJECT_CATEGORIES.map((c) => ({
+    id: c.id,
+    label: c.label,
+    n: courses.filter((x) => x.subjectCategory === c.id).length,
+  })).filter((c) => c.n > 0);
 
   return (
     <li className="ur" data-uni={university.slug}>
@@ -27,13 +32,12 @@ export function UniversityRow({ university, courses }: { university: University;
           {university.city}, {university.region === university.city ? university.country : university.region}
         </p>
       </div>
-      <p className="ur-counts" aria-label={`${physics} Physics and ${engineering} Engineering courses`}>
-        <span>
-          <b>{physics}</b> Physics
-        </span>
-        <span>
-          <b>{engineering}</b> Engineering
-        </span>
+      <p className="ur-counts" aria-label={`Courses: ${counts.map((c) => `${c.n} ${c.label}`).join(', ')}`}>
+        {counts.map((c) => (
+          <span key={c.id}>
+            <b>{c.n}</b> {c.label}
+          </span>
+        ))}
       </p>
       {university.rankings.length > 0 ? (
         <div className="ur-rank">

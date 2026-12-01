@@ -168,14 +168,16 @@ function UniversityDetail({ universityId }: { universityId: string }) {
         </section>
 
         <aside className="ud-side" aria-label="About this university">
-          <section className="ud-sec">
-            <h2 className="ud-h ud-h-sm">Departments</h2>
-            <ul className="ud-depts">
-              {university.departments.map((d) => (
-                <li key={d}>{d}</li>
-              ))}
-            </ul>
-          </section>
+          {university.departments.length > 0 ? (
+            <section className="ud-sec">
+              <h2 className="ud-h ud-h-sm">Departments</h2>
+              <ul className="ud-depts">
+                {university.departments.map((d) => (
+                  <li key={d}>{d}</li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           {/* Only verified rankings are served (src/data/universities.ts); with
               none, the section is omitted rather than shown empty. */}

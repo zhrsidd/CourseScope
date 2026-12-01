@@ -28,7 +28,7 @@ export function SearchBar({
           aria-label="Search courses"
           className="field"
           list="search-suggestions"
-          placeholder="Try “physics AAA”, “engineering without chemistry”, “universities requiring ESAT”"
+          placeholder="Try “physics AAA”, “medicine UCAT”, “nursing”, “universities requiring ESAT”"
         />
         <datalist id="search-suggestions">
           {SEARCH_EXAMPLES.map((example) => (

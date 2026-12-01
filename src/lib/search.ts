@@ -294,10 +294,18 @@ const ENGINEERING_SUBS = new Set<SubjectSubcategory>([
 
 export const SEARCH_EXAMPLES = [
   'physics AAA',
+  'medicine UCAT',
   'engineering without chemistry',
+  'dentistry',
+  'nursing',
+  'universities requiring ESAT',
   'physics further maths recommended',
   'mechanical engineering AAA',
-  'universities requiring ESAT',
+  'veterinary',
+  'pharmacy',
+  'physiotherapy',
+  'biomedical sciences',
+  'physician associate',
   'physics courses without admissions tests',
   'engineering courses requiring further maths',
 ];
