@@ -39,6 +39,7 @@ import {
   testFixtureCourses,
   universities,
   allUniversities,
+  universityById,
   FIXTURE_IDS,
   LEEDS_NON_2027_PAGES,
   batch8MedicineCourses,
@@ -70,6 +71,7 @@ import {
   getRankings,
   preferredRanking,
   rankingIsVerified,
+  rankLabel,
   primaryOffer,
   typicalOfferLabel,
 } from '@/lib/format';
@@ -6002,7 +6004,11 @@ check(
   const medicineDeadline = (d: ApplicationDeadline) =>
     d.appliesTo.kind === 'subject-category' && d.appliesTo.category === 'medicine';
   check('  …while every seed is still kept, unpublished, for when it is verified',
-    `${allUniversities.flatMap((u) => u.rankings).length}/${allUniversities.filter((u) => !medicineOnlyUniversityIds.has(u.id)).flatMap((u) => u.applicationDeadlines).filter((d) => !medicineDeadline(d)).length}`, '67/49');
+    `${allUniversities.flatMap((u) => u.rankings).filter((r) => r.verificationStatus !== 'verified').length}/${allUniversities.filter((u) => !medicineOnlyUniversityIds.has(u.id)).flatMap((u) => u.applicationDeadlines).filter((d) => !medicineDeadline(d)).length}`, '45/49');
+  check('  …and the 28 QS 2027 overall positions read from QS are shown, each with source, title and date, replacing (never sitting beside) a placeholder',
+    `${universities.flatMap((u) => u.rankings).length}/${universities.flatMap((u) => u.rankings).every((r) => r.provider === 'QS World University Rankings' && r.category === 'overall' && r.edition === 2027 && rankingIsVerified(r))}/${allUniversities.every((u) => new Set(u.rankings.map((r) => r.id)).size === u.rankings.length)}`, '28/true/true');
+  check('  …ties and bands are shown as QS prints them (Imperial =2, Oxford 4, Keele 801-850), and RVC and Hull York, absent from the QS list, have none',
+    `${rankLabel(preferredRanking(universityById['imperial'], 'overall'))} ${rankLabel(preferredRanking(universityById['oxford'], 'overall'))} ${rankLabel(preferredRanking(universityById['keele'], 'overall'))} ${universityById['rvc'].rankings.length}${universityById['hyms'].rankings.length}`, '#=2 #4 #801-850 00');
   check('  …and the three verified deadlines are still shown',
     universities.flatMap((u) => u.applicationDeadlines).filter((d) => !medicineDeadline(d)).length, 3);
   // Universities added for Medicine alone are covered in sections 33 and 34.
@@ -6608,8 +6614,8 @@ check(
     batch12MedicineCourses.map((c) => c.id).sort().join(',') === 'exeter-medicine-bmbs--2027,liverpool-medicine-mbchb--2027,newcastle-medicine-mbbs--2027'
       && batch12MedicineCourses.every((c) => c.provenance.verificationStatus === 'verified' && c.provenance.sourceUrl
         && c.provenance.sourceTitle && c.provenance.lastVerified === '2026-11-24'), true);
-  check('  …three new universities, each served, none with ranking positions',
-    ['newcastle', 'liverpool', 'exeter'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 0), true);
+  check('  …three new universities, each served, with only the verified QS overall position',
+    ['newcastle', 'liverpool', 'exeter'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 1 && universityById[id].rankings.length === 1), true);
   check('Universities added for health subjects alone: Hull York, Newcastle, Liverpool, Exeter, RVC, Surrey, Keele, Reading',
     [...medicineOnlyUniversityIds].sort().join(','), 'exeter,hyms,keele,liverpool,newcastle,reading,rvc,surrey');
   check('Leicester is not listed (bot challenge), and Keele has no Medicine record (its requirements page is for 2026 entry)',
@@ -6712,8 +6718,8 @@ check(
     recs.map((c) => `${c.universityId}:${c.admissionsTest.code}`).filter((x) => !x.endsWith(':unknown')).join(','), 'cambridge:esat');
   check('Cambridge’s RCVS accreditation warning is on the record, not only in research',
     /will not enrol new students in October 2027/.test(courseById['cambridge-veterinary-medicine-vetmb--2027'].cycleNote ?? ''), true);
-  check('RVC and Surrey are served universities with no ranking positions',
-    ['rvc', 'surrey'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 0), true);
+  check('RVC is served with no ranking (not on the QS list); Surrey carries only its verified QS position',
+    `${universities.some((u) => u.id === 'rvc') && allUniversities.find((u) => u.id === 'rvc')!.rankings.length === 0}/${allUniversities.find((u) => u.id === 'surrey')!.rankings.length}`, 'true/1');
   const v = (id: string, al: [string, string][]) => evaluateCourse(courseById[id], profile(al)).verdict;
   check('Liverpool: Biology and Chemistry at AAA meets',
     v('liverpool-veterinary-science-bvsc--2027', [['Biology', 'A'], ['Chemistry', 'A'], ['Physics', 'A']]), 'meets');

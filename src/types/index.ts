@@ -434,6 +434,8 @@ export interface Ranking {
   category: RankingCategory;
   categoryLabel: string;
   rank: number;
+  /** The position as the provider prints it when that differs from `rank`: "=8" for a tie, "801-850" for a band. */
+  rankText?: string;
   sourceUrl: string | null;
   sourceTitle: string | null;
   lastVerified: string | null;

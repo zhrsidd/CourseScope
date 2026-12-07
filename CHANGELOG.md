@@ -5,6 +5,12 @@ The student-facing release notes are also shown in the app, on the methodology p
 
 ## Unreleased
 
+- **QS World University Rankings 2027 positions.** The overall QS position of 28 universities is now shown, read from
+  a saved copy of the TopUniversities.com ranking page (published 18 June 2026; Europe, United Kingdom). Ties are shown
+  as QS prints them (Imperial =2) and Keele as its published band (801-850). Royal Veterinary College and Hull York
+  Medical School are not on QS's list and show no position. Only the overall list was read: no QS subject ranking is
+  recorded, and placeholder positions remain hidden.
+
 - **Five more subjects.** Pharmacy (7 MPharm courses), Biomedical Sciences (7), Nursing (9, across adult, child and
   mental health fields, each its own record with its own UCAS code), Physiotherapy (1) and Physician Associate (1).
   All read from the universities' own pages on 2026-12-01 for 2027 entry, with research notes in `research/`.

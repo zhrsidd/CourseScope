@@ -341,7 +341,7 @@ const ROWS: Row[] = [
       const r = u ? getRanking(u, 'physics-astronomy') : null;
       return r ? (
         <span>
-          <span className="font-semibold tabular-nums">#{r.rank}</span>{' '}
+          <span className="font-semibold tabular-nums">#{r.rankText ?? r.rank}</span>{' '}
           <span className="text-xs text-ink-faint">
             {r.providerShort} {r.edition}
             {rankingIsVerified(r) ? '' : ' · unverified'}
@@ -359,7 +359,7 @@ const ROWS: Row[] = [
       const r = u ? getRanking(u, 'engineering-technology') : null;
       return r ? (
         <span>
-          <span className="font-semibold tabular-nums">#{r.rank}</span>{' '}
+          <span className="font-semibold tabular-nums">#{r.rankText ?? r.rank}</span>{' '}
           <span className="text-xs text-ink-faint">
             {r.providerShort} {r.edition}
             {rankingIsVerified(r) ? '' : ' · unverified'}

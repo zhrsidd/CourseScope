@@ -40,7 +40,7 @@ export function RankingBadge({
     <span className="inline-flex flex-col">
       <span className="label">{CATEGORY_LABEL[category]}</span>
       <span className="flex flex-wrap items-baseline gap-1.5">
-        <span className="text-sm font-semibold tabular-nums text-navy-900">#{ranking.rank}</span>
+        <span className="text-sm font-semibold tabular-nums text-navy-900">#{ranking.rankText ?? ranking.rank}</span>
         {showProvider ? (
           <span className="text-xs text-ink-faint">
             {ranking.providerShort} {ranking.edition}
@@ -80,7 +80,7 @@ export function RankingRow({ ranking }: { ranking: Ranking }) {
           <Badge tone={verified ? 'green' : 'demo'}>
             {verified ? 'Verified' : VERIFICATION_LABEL[ranking.verificationStatus]}
           </Badge>
-          <span className="text-lg font-semibold tabular-nums text-navy-900">#{ranking.rank}</span>
+          <span className="text-lg font-semibold tabular-nums text-navy-900">#{ranking.rankText ?? ranking.rank}</span>
         </div>
       </div>
       <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint">

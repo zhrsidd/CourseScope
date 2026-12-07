@@ -27,6 +27,7 @@ import type {
   University,
   VerificationStatus,
 } from '@/types';
+import { qsOverall2027 } from './rankings.qs';
 
 interface RankSeed {
   overall?: number;
@@ -194,6 +195,13 @@ function slugifyLabel(label: string): string {
   return label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
+/** A verified ranking replaces the placeholder with the same id; it never sits beside it. */
+function withVerifiedRankings(universityId: string, seeded: Ranking[]): Ranking[] {
+  const verified = qsOverall2027.filter((r) => r.universityId === universityId);
+  const ids = new Set(verified.map((r) => r.id));
+  return [...seeded.filter((r) => !ids.has(r.id)), ...verified];
+}
+
 function makeUniversity(seed: UniversitySeed): University {
   const o = seed.overview ?? {};
   return {
@@ -209,7 +217,7 @@ function makeUniversity(seed: UniversitySeed): University {
     website: `https://www.${seed.domain}`,
     admissionsUrl: null,
     departments: seed.departments,
-    rankings: buildRankings(seed.id, seed.ranks),
+    rankings: withVerifiedRankings(seed.id, buildRankings(seed.id, seed.ranks)),
     applicationDeadlines: buildDeadlines(seed.id, seed.deadlines),
     admissionsOverview: {
       typicalOffer: o.typicalOffer ?? null,
