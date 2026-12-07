@@ -53,6 +53,8 @@ import {
   biomedicalB1Courses,
   nursingN1Courses,
   healthH1Courses,
+  healthH2Courses,
+  healthH3Courses,
 } from '@/data';
 import { shells2028 } from '@/data/courses.2028-shells';
 import { course, offer, atLeastAt, oneOf } from '@/data/builders';
@@ -6005,8 +6007,8 @@ check(
     d.appliesTo.kind === 'subject-category' && d.appliesTo.category === 'medicine';
   check('  …while every seed is still kept, unpublished, for when it is verified',
     `${allUniversities.flatMap((u) => u.rankings).filter((r) => r.verificationStatus !== 'verified').length}/${allUniversities.filter((u) => !medicineOnlyUniversityIds.has(u.id)).flatMap((u) => u.applicationDeadlines).filter((d) => !medicineDeadline(d)).length}`, '45/49');
-  check('  …and the 28 QS 2027 overall positions read from QS are shown, each with source, title and date, replacing (never sitting beside) a placeholder',
-    `${universities.flatMap((u) => u.rankings).length}/${universities.flatMap((u) => u.rankings).every((r) => r.provider === 'QS World University Rankings' && r.category === 'overall' && r.edition === 2027 && rankingIsVerified(r))}/${allUniversities.every((u) => new Set(u.rankings.map((r) => r.id)).size === u.rankings.length)}`, '28/true/true');
+  check('  …and the 31 QS 2027 overall positions read from QS are shown, each with source, title and date, replacing (never sitting beside) a placeholder',
+    `${universities.flatMap((u) => u.rankings).length}/${universities.flatMap((u) => u.rankings).every((r) => r.provider === 'QS World University Rankings' && r.category === 'overall' && r.edition === 2027 && rankingIsVerified(r))}/${allUniversities.every((u) => new Set(u.rankings.map((r) => r.id)).size === u.rankings.length)}`, '31/true/true');
   check('  …ties and bands are shown as QS prints them (Imperial =2, Oxford 4, Keele 801-850), and RVC and Hull York, absent from the QS list, have none',
     `${rankLabel(preferredRanking(universityById['imperial'], 'overall'))} ${rankLabel(preferredRanking(universityById['oxford'], 'overall'))} ${rankLabel(preferredRanking(universityById['keele'], 'overall'))} ${universityById['rvc'].rankings.length}${universityById['hyms'].rankings.length}`, '#=2 #4 #801-850 00');
   check('  …and the three verified deadlines are still shown',
@@ -6616,8 +6618,8 @@ check(
         && c.provenance.sourceTitle && c.provenance.lastVerified === '2026-11-24'), true);
   check('  …three new universities, each served, with only the verified QS overall position',
     ['newcastle', 'liverpool', 'exeter'].every((id) => universities.some((u) => u.id === id) && allUniversities.find((u) => u.id === id)!.rankings.length === 1 && universityById[id].rankings.length === 1), true);
-  check('Universities added for health subjects alone: Hull York, Newcastle, Liverpool, Exeter, RVC, Surrey, Keele, Reading',
-    [...medicineOnlyUniversityIds].sort().join(','), 'exeter,hyms,keele,liverpool,newcastle,reading,rvc,surrey');
+  check('Universities added for health subjects alone: Hull York, Newcastle, Liverpool, Exeter, RVC, Surrey, Keele, Reading, Brunel, Brighton, Sussex',
+    [...medicineOnlyUniversityIds].sort().join(','), 'brighton,brunel,exeter,hyms,keele,liverpool,newcastle,reading,rvc,surrey,sussex');
   check('Leicester is not listed (bot challenge), and Keele has no Medicine record (its requirements page is for 2026 entry)',
     `${universities.some((u) => u.id === 'leicester')}/${courses.some((c) => c.universityId === 'keele' && c.subjectCategory === 'medicine')}`, 'false/false');
   check('Newcastle cites its 2027 Admissions Policy as a second source',
@@ -6827,6 +6829,66 @@ check(
     'meets/does-not-meet');
   check('Search: “physiotherapy” and “physician associate” find their records',
     search('physiotherapy').some((r) => r.id === recs[0].id) && search('physician associate').some((r) => r.id === recs[1].id), true);
+}
+
+/* ================================================================== */
+/* 42. Dentistry and Physiotherapy batch H2                            */
+/* ================================================================== */
+{
+  console.log('\n42 — Dentistry and Physiotherapy (batch H2)');
+  const recs = healthH2Courses;
+  check('H2: six records, verified for 2027 with source, title and date',
+    recs.length === 6 && recs.every((c) => c.provenance.verificationStatus === 'verified' && c.provenance.sourceUrl
+      && c.provenance.sourceTitle && c.provenance.lastVerified === '2026-12-07' && c.applicationYear === '2027' && courseById[c.id]), true);
+  check('  …UCAS codes as printed',
+    recs.map((c) => `${c.universityId}:${c.subjectCategory}:${c.courseCode}`).sort().join(','),
+    'brunel:physiotherapy:B160,kcl:physiotherapy:B160,keele:physiotherapy:B160,nottingham:physiotherapy:B160,qmul:dentistry:A200,southampton:physiotherapy:B160');
+  check('  …only Queen Mary names an admissions test (UCAT); physiotherapy pages record silence, never “none”',
+    recs.map((c) => `${c.universityId}:${c.admissionsTest.code}`).filter((x) => !x.endsWith(':unknown')).join(','), 'qmul:ucat');
+  const v = (id: string, al: [string, string][]) => evaluateCourse(courseById[id], profile(al)).verdict;
+  check('Queen Mary dentistry: A*AA with Chemistry and Biology meets; AAA without a second science does not',
+    `${v('qmul-dentistry-bds--2027', [['Chemistry', 'A*'], ['Biology', 'A'], ['History', 'A']])}/${v('qmul-dentistry-bds--2027', [['Chemistry', 'A'], ['History', 'A'], ['English Literature', 'A']])}`,
+    'meets/does-not-meet');
+  check('King’s physiotherapy: AAB with Biology A and Psychology B meets; AAB with only one listed subject does not',
+    `${v('kcl-physiotherapy-bsc--2027', [['Biology', 'A'], ['Psychology', 'B'], ['History', 'A']])}/${v('kcl-physiotherapy-bsc--2027', [['Biology', 'A'], ['History', 'B'], ['English Literature', 'A']])}`,
+    'meets/does-not-meet');
+  check('Nottingham physiotherapy: AAB with Biology B meets; AAB with no biological science does not',
+    `${v('nottingham-physiotherapy-bsc--2027', [['Biology', 'B'], ['History', 'A'], ['English Literature', 'A']])}/${v('nottingham-physiotherapy-bsc--2027', [['History', 'A'], ['English Literature', 'A'], ['Geography', 'B']])}`,
+    'meets/does-not-meet');
+  check('Brunel physiotherapy: ABB with a B in Psychology meets',
+    v('brunel-physiotherapy-bsc--2027', [['History', 'A'], ['Psychology', 'B'], ['English Literature', 'B']]), 'meets');
+  check('Keele physiotherapy: ABB overall is review, because its subject rules were not read, never a pass',
+    v('keele-physiotherapy-msci--2027', [['Biology', 'A'], ['History', 'B'], ['English Literature', 'B']]), 'review-required');
+  check('Search: “physiotherapy” finds all five, “dentistry” finds Queen Mary',
+    recs.filter((c) => c.subjectCategory === 'physiotherapy').every((c) => search('physiotherapy').some((r) => r.id === c.id)) && search('dentistry').some((r) => r.id === 'qmul-dentistry-bds--2027'), true);
+}
+
+/* ================================================================== */
+/* 43. Biomedical, Pharmacy and Nursing batch H3                       */
+/* ================================================================== */
+{
+  console.log('\n43 — Biomedical Sciences, Pharmacy and Nursing (batch H3)');
+  const recs = healthH3Courses;
+  check('H3: five records, verified for 2027 with source, title and date',
+    recs.length === 5 && recs.every((c) => c.provenance.verificationStatus === 'verified' && c.provenance.sourceUrl
+      && c.provenance.sourceTitle && c.provenance.lastVerified === '2026-12-07' && c.applicationYear === '2027' && courseById[c.id]), true);
+  check('  …UCAS codes as printed',
+    recs.map((c) => `${c.universityId}:${c.subjectCategory}:${c.courseCode}`).sort().join(','),
+    'brighton:pharmacy:B230,exeter:nursing:B701,liverpool:biomedical-sciences:C130,reading:pharmacy:B230,sussex:biomedical-sciences:C702');
+  check('  …no admissions test is invented', recs.every((c) => c.admissionsTest.code === 'unknown'), true);
+  const v = (id: string, al: [string, string][]) => evaluateCourse(courseById[id], profile(al)).verdict;
+  check('Liverpool biomedical: ABB with Biology and Chemistry meets; without Chemistry does not',
+    `${v('liverpool-biomedical-sciences-bsc--2027', [['Biology', 'A'], ['Chemistry', 'B'], ['History', 'B']])}/${v('liverpool-biomedical-sciences-bsc--2027', [['Biology', 'A'], ['Psychology', 'B'], ['History', 'B']])}`,
+    'meets/does-not-meet');
+  check('Reading pharmacy: ABB with Chemistry B and Biology meets; Biology and Physics without Chemistry does not',
+    `${v('reading-pharmacy-mpharm--2027', [['Chemistry', 'B'], ['Biology', 'A'], ['History', 'B']])}/${v('reading-pharmacy-mpharm--2027', [['Biology', 'A'], ['Physics', 'B'], ['History', 'B']])}`,
+    'meets/does-not-meet');
+  check('Sussex and Brighton print ranges (ABB-BBB, AAB–BBB), so overall grades are review, never a pass',
+    `${v('sussex-biomedical-science-bsc--2027', [['Biology', 'A'], ['Chemistry', 'A'], ['History', 'A']])}/${v('brighton-pharmacy-mpharm--2027', [['Chemistry', 'A'], ['Biology', 'A'], ['History', 'A']])}`,
+    'review-required/review-required');
+  check('Exeter adult nursing: BBB in any subjects meets; BBC does not',
+    `${v('exeter-nursing-adult-bsc--2027', [['History', 'B'], ['English Literature', 'B'], ['Geography', 'B']])}/${v('exeter-nursing-adult-bsc--2027', [['History', 'B'], ['English Literature', 'B'], ['Geography', 'C']])}`,
+    'meets/does-not-meet');
 }
 
 console.log(failures === 0 ? '\nAll checks passed.' : `\n${failures} check(s) failed.`);

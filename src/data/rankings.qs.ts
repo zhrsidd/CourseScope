@@ -61,5 +61,8 @@ export const qsOverall2027: Ranking[] = [
   qs('reading', '=196', 196),
   qs('loughborough', '203', 203),
   qs('surrey', '=246', 246),
+  qs('brunel', '353', 353),
+  qs('sussex', '=273', 273),
+  qs('brighton', '901-950', 901),
   qs('keele', '801-850', 801),
 ];

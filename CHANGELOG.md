@@ -5,6 +5,13 @@ The student-facing release notes are also shown in the app, on the methodology p
 
 ## Unreleased
 
+- **More universities for the health subjects (11 courses, 3 new universities).** Dentistry: Queen Mary. Physiotherapy:
+  Nottingham, Brunel, King's, Southampton and Keele (its four-year MSci). Biomedical Sciences: Liverpool and Sussex.
+  Pharmacy: Reading and Brighton. Adult Nursing: Exeter. All read from the universities' own pages on 2026-12-07 for 2027
+  entry. Brunel, Sussex and Brighton are new universities, with their QS 2027 positions. Pages behind a bot challenge
+  (Cardiff and Dundee dentistry) or without a clear 2027 cycle were not recorded; see `research/health-h2.md` and
+  `research/health-h3.md`.
+
 - **QS World University Rankings 2027 positions.** The overall QS position of 28 universities is now shown, read from
   a saved copy of the TopUniversities.com ranking page (published 18 June 2026; Europe, United Kingdom). Ties are shown
   as QS prints them (Imperial =2) and Keele as its published band (801-850). Royal Veterinary College and Hull York
