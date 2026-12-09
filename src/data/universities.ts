@@ -27,7 +27,7 @@ import type {
   University,
   VerificationStatus,
 } from '@/types';
-import { qsOverall2027 } from './rankings.qs';
+import { qsOverall2027, qsRankingNotes } from './rankings.qs';
 
 interface RankSeed {
   overall?: number;
@@ -218,6 +218,7 @@ function makeUniversity(seed: UniversitySeed): University {
     admissionsUrl: null,
     departments: seed.departments,
     rankings: withVerifiedRankings(seed.id, buildRankings(seed.id, seed.ranks)),
+    rankingNote: qsRankingNotes[seed.id],
     applicationDeadlines: buildDeadlines(seed.id, seed.deadlines),
     admissionsOverview: {
       typicalOffer: o.typicalOffer ?? null,

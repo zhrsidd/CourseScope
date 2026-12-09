@@ -1,4 +1,4 @@
-import type { Ranking } from '@/types';
+import type { Ranking, RankingNote } from '@/types';
 
 /**
  * QS World University Rankings 2027, overall, for the universities in the catalogue.
@@ -66,3 +66,17 @@ export const qsOverall2027: Ranking[] = [
   qs('brighton', '901-950', 901),
   qs('keele', '801-850', 801),
 ];
+
+/**
+ * Hull York Medical School is a joint school of two universities and is not itself on the QS list.
+ * The note names the two QS positions as theirs; neither is shown as the medical school's.
+ */
+export const qsRankingNotes: Record<string, RankingNote> = {
+  hyms: {
+    text:
+      'QS does not rank Hull York Medical School separately. QS 2027 lists the University of Hull at =575 and the University of York at =158. Those are the positions of the two universities, not of the medical school.',
+    sourceUrl: SOURCE_URL,
+    sourceTitle: SOURCE_TITLE,
+    lastVerified: '2026-12-09',
+  },
+};

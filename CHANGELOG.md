@@ -5,6 +5,7 @@ The student-facing release notes are also shown in the app, on the methodology p
 
 ## Unreleased
 
+- **Hull York Medical School: a labelled QS note.** QS does not rank the medical school separately, so the page shows no position of its own. It carries a sourced note giving QS 2027's positions for the University of Hull (=575) and the University of York (=158), stated as the universities' positions. New `RankingNote` type; engine-check and smoke assertions added.
 - **More universities for the health subjects (11 courses, 3 new universities).** Dentistry: Queen Mary. Physiotherapy:
   Nottingham, Brunel, King's, Southampton and Keele (its four-year MSci). Biomedical Sciences: Liverpool and Sussex.
   Pharmacy: Reading and Brighton. Adult Nursing: Exeter. All read from the universities' own pages on 2026-12-07 for 2027

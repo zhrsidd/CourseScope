@@ -443,6 +443,17 @@ export interface Ranking {
   notes: string | null;
 }
 
+/**
+ * Why a university has no ranking of its own, where the provider's page says something relevant.
+ * It states what was read and never stands in for a position.
+ */
+export interface RankingNote {
+  text: string;
+  sourceUrl: string;
+  sourceTitle: string;
+  lastVerified: string;
+}
+
 /* ------------------------------------------------------------------ */
 /* Application deadlines                                               */
 /* ------------------------------------------------------------------ */
@@ -614,6 +625,8 @@ export interface University {
   admissionsUrl: string | null;
   departments: string[];
   rankings: Ranking[];
+  /** Plain explanation shown with the rankings when a university has no position of its own. */
+  rankingNote?: RankingNote;
   applicationDeadlines: ApplicationDeadline[];
   admissionsOverview: UniversityAdmissionsOverview;
   verificationStatus: VerificationStatus;
