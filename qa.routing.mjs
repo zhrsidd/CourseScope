@@ -97,8 +97,8 @@ for (const [label, h, expect] of legacy) {
 {
   const { ctx, p } = await mk(); await go(p, '/universities');
   const links = await p.$$eval('a', (as) => as.filter((a) => /View courses/.test(a.textContent ?? '')).map((a) => a.getAttribute('href').replace(/^#/, '')));
-  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
-  t('the Universities page has 30 "View courses" links', links.length === 30, `${links.length}`);
+  // 33 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1); Brunel (H2); Sussex, Brighton (H3).
+  t('the Universities page has 33 "View courses" links', links.length === 33, `${links.length}`);
   let ok = 0; const bad = [];
   for (const href of links) {
     await p.goto(`${BASE}/#${href}`, { waitUntil: 'networkidle' }); await p.waitForTimeout(250);
@@ -288,10 +288,10 @@ for (const [label, h, expect] of legacy) {
   // 586 verified for 2027 = 562 + verified Medicine: four (batch 8), three (batch 9), eight (batches 10-11), three (batch 12)
   // + six verified Dentistry (batch D1) + eight verified Veterinary (batch V1).
   // 6 awaiting = 5 + St Andrews Medicine (batch 9), whose page prints no A-level grades.
-  t('record-state counts are computed (619 / 6 / 562 for this catalogue)', nums.join('/') === '619/6/562', nums.join('/'));
+  t('record-state counts are computed (630 / 6 / 562 for this catalogue)', nums.join('/') === '630/6/562', nums.join('/'));
   await p.getByRole('button', { name: 'View coverage as a table' }).click(); await p.waitForTimeout(400);
-  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
-  t('coverage can be read as a real table', (await p.locator('.lp-table tbody tr').count()) === 30);
+  // 33 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1); Brunel (H2); Sussex, Brighton (H3).
+  t('coverage can be read as a real table', (await p.locator('.lp-table tbody tr').count()) === 33);
   // keyboard (reload so focus starts at the document, as the existing QA does)
   await go(p, '/other'); await go(p, '/'); await p.reload({ waitUntil: 'networkidle' }); await p.waitForTimeout(600);
   await p.evaluate(() => document.activeElement?.blur?.());

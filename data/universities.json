@@ -1264,6 +1264,129 @@
     "verificationStatus": "demo"
   },
   {
+    "id": "brunel",
+    "slug": "brunel",
+    "name": "Brunel University of London",
+    "shortName": "Brunel",
+    "initials": "BRU",
+    "city": "Uxbridge",
+    "region": "London",
+    "country": "United Kingdom",
+    "website": "https://www.brunel.ac.uk",
+    "admissionsUrl": null,
+    "departments": [],
+    "admissionsOverview": {
+      "typicalOffer": null,
+      "requiredSubjectsNote": null,
+      "furtherMathematics": "unknown",
+      "furtherMathematicsNote": null,
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "admissionsTestsNote": null,
+      "interviews": "not-stated",
+      "interviewsNote": null,
+      "internationalNotes": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "applicationDeadline": null,
+      "provenance": {
+        "verificationStatus": "demo",
+        "identityVerification": "official-page",
+        "identityNote": null,
+        "officialUrl": "https://www.brunel.ac.uk",
+        "sourceUrl": null,
+        "sourceTitle": null,
+        "lastVerified": null,
+        "sources": []
+      }
+    },
+    "verificationStatus": "demo"
+  },
+  {
+    "id": "sussex",
+    "slug": "sussex",
+    "name": "University of Sussex",
+    "shortName": "Sussex",
+    "initials": "SUS",
+    "city": "Brighton",
+    "region": "South East England",
+    "country": "United Kingdom",
+    "website": "https://www.sussex.ac.uk",
+    "admissionsUrl": null,
+    "departments": [],
+    "admissionsOverview": {
+      "typicalOffer": null,
+      "requiredSubjectsNote": null,
+      "furtherMathematics": "unknown",
+      "furtherMathematicsNote": null,
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "admissionsTestsNote": null,
+      "interviews": "not-stated",
+      "interviewsNote": null,
+      "internationalNotes": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "applicationDeadline": null,
+      "provenance": {
+        "verificationStatus": "demo",
+        "identityVerification": "official-page",
+        "identityNote": null,
+        "officialUrl": "https://www.sussex.ac.uk",
+        "sourceUrl": null,
+        "sourceTitle": null,
+        "lastVerified": null,
+        "sources": []
+      }
+    },
+    "verificationStatus": "demo"
+  },
+  {
+    "id": "brighton",
+    "slug": "brighton",
+    "name": "University of Brighton",
+    "shortName": "Brighton",
+    "initials": "BRI",
+    "city": "Brighton",
+    "region": "South East England",
+    "country": "United Kingdom",
+    "website": "https://www.brighton.ac.uk",
+    "admissionsUrl": null,
+    "departments": [],
+    "admissionsOverview": {
+      "typicalOffer": null,
+      "requiredSubjectsNote": null,
+      "furtherMathematics": "unknown",
+      "furtherMathematicsNote": null,
+      "gcseRequirements": null,
+      "englishLanguageRequirements": null,
+      "admissionsTestsNote": null,
+      "interviews": "not-stated",
+      "interviewsNote": null,
+      "internationalNotes": null,
+      "contextualOffer": {
+        "availability": "unknown",
+        "details": null
+      },
+      "applicationDeadline": null,
+      "provenance": {
+        "verificationStatus": "demo",
+        "identityVerification": "official-page",
+        "identityNote": null,
+        "officialUrl": "https://www.brighton.ac.uk",
+        "sourceUrl": null,
+        "sourceTitle": null,
+        "lastVerified": null,
+        "sources": []
+      }
+    },
+    "verificationStatus": "demo"
+  },
+  {
     "id": "exeter",
     "slug": "exeter",
     "name": "University of Exeter",
