@@ -59,7 +59,7 @@ const PROF = { 'ukcf.profile.v1': JSON.stringify(prof) };
   await p.getByRole('button', { name: /Save university/ }).click();
   t('  …save university toggles', (await p.getByRole('button', { name: /^Saved$/ }).getAttribute('aria-pressed')) === 'true');
   await go(p, '/universities');
-  await p.locator('a[href*="/university/"]').nth(3).click(); await p.waitForTimeout(500);
+  await p.locator('a[href*="/university/"]:not([href$="/imperial"])').nth(3).click(); await p.waitForTimeout(500);
   t('  …navigating from the university list to another university works', (await hashOf(p)).startsWith('#/university/') && !(await hashOf(p)).endsWith('/imperial'));
   await go(p, '/university/imperial'); await p.evaluate(() => { localStorage.setItem('ukcf.entryYear.v1', JSON.stringify('2028')); });
   const { ctx: c2, p: p2 } = await mk({ 'ukcf.entryYear.v1': JSON.stringify('2028') }); await go(p2, '/university/imperial');
@@ -74,8 +74,8 @@ const PROF = { 'ukcf.profile.v1': JSON.stringify(prof) };
   const sw = await cm.locator('.cm-scroll').evaluate((e) => e.scrollWidth - e.clientWidth);
   t('coverage matrix on a phone needs no sideways scrolling', sw <= 1, `${sw}px`);
   const blocks = await cm.locator('tbody tr').count();
-  // 30 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1).
-  t('  …all universities are still present, one block each', blocks === 30, `${blocks}`);
+  // 33 = 22 + universities added for health subjects: Hull York (batch 11); Newcastle, Liverpool, Exeter (batch 12); RVC, Surrey (V1); Keele (P1); Reading (H1); Brunel (H2); Sussex, Brighton (H3).
+  t('  …all universities are still present, one block each', blocks === 33, `${blocks}`);
   t('  …every shown tile group is labelled with its column', await cm.locator('tbody td:not([data-total="0"])').evaluateAll((c) => c.every((x) => getComputedStyle(x, '::before').content.length > 2)));
   const rowCells = await cm.locator('tbody tr').first().locator('td').count();
   t('  …cells keep column labels for assistive tech (table roles retained)', (await cm.locator('table[role=table]').count()) === 1 && rowCells >= 2);

@@ -723,8 +723,14 @@ log('\n20. v1.0.0 — CourseScope BRAND AND PRODUCTION CONFIG');
   /* ---- University-level placeholders are not served ---- */
   await goto(page, '/university/imperial');
   const uni = await main(page);
-  t('university page shows no sample rankings, sample deadlines or “(demo)” text',
-    !/Sample data|\(demo\)|demo value/i.test(uni) && !/Rankings/.test(uni), '');
+  t('university page shows no sample data, sample deadlines or “(demo)” text',
+    !/Sample data|\(demo\)|demo value/i.test(uni), '');
+  t('  …and its ranking is the verified QS 2027 position, tie marked as QS prints it (=2)',
+    /QS World University Rankings 2027/.test(uni) && /#=2/.test(uni), '');
+  await goto(page, '/university/hyms');
+  const hy = await main(page);
+  t('Hull York shows a ranking note naming Hull and York’s QS positions, and no position of its own',
+    (await page.getByTestId('ranking-note').count()) === 1 && /=575/.test(hy) && /=158/.test(hy) && !/#\d/.test(await page.getByTestId('ranking-note').innerText()), '');
   await goto(page, '/universities');
   t('universities list shows no placeholder ranking badges', !/sample|Not available/i.test(await main(page)));
   t('footer version is v1.1.0', /v1\.1\.0/.test(await page.locator('footer').innerText()));

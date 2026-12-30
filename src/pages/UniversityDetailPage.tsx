@@ -181,18 +181,31 @@ function UniversityDetail({ universityId }: { universityId: string }) {
 
           {/* Only verified rankings are served (src/data/universities.ts); with
               none, the section is omitted rather than shown empty. */}
-          {university.rankings.length === 0 ? null : (
+          {university.rankings.length === 0 && !university.rankingNote ? null : (
             <section className="ud-sec">
               <h2 className="ud-h ud-h-sm">Rankings</h2>
-              <div>
-                {university.rankings.map((r) => (
-                  <RankingRow key={r.id} ranking={r} />
-                ))}
-              </div>
-              <p className="ud-fine">
-                Listed per provider, edition and category, each with its own source and verification status. Never
-                averaged or combined.
-              </p>
+              {university.rankings.length > 0 ? (
+                <>
+                  <div>
+                    {university.rankings.map((r) => (
+                      <RankingRow key={r.id} ranking={r} />
+                    ))}
+                  </div>
+                  <p className="ud-fine">
+                    Listed per provider, edition and category, each with its own source and verification status. Never
+                    averaged or combined.
+                  </p>
+                </>
+              ) : null}
+              {university.rankingNote ? (
+                <p className="ud-note" data-testid="ranking-note">
+                  {university.rankingNote.text}{' '}
+                  <a href={university.rankingNote.sourceUrl} target="_blank" rel="noreferrer" className="link">
+                    {university.rankingNote.sourceTitle}
+                  </a>
+                  , read {formatDate(university.rankingNote.lastVerified)}.
+                </p>
+              ) : null}
             </section>
           )}
 

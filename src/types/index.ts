@@ -434,11 +434,24 @@ export interface Ranking {
   category: RankingCategory;
   categoryLabel: string;
   rank: number;
+  /** The position as the provider prints it when that differs from `rank`: "=8" for a tie, "801-850" for a band. */
+  rankText?: string;
   sourceUrl: string | null;
   sourceTitle: string | null;
   lastVerified: string | null;
   verificationStatus: VerificationStatus;
   notes: string | null;
+}
+
+/**
+ * Why a university has no ranking of its own, where the provider's page says something relevant.
+ * It states what was read and never stands in for a position.
+ */
+export interface RankingNote {
+  text: string;
+  sourceUrl: string;
+  sourceTitle: string;
+  lastVerified: string;
 }
 
 /* ------------------------------------------------------------------ */
@@ -612,6 +625,8 @@ export interface University {
   admissionsUrl: string | null;
   departments: string[];
   rankings: Ranking[];
+  /** Plain explanation shown with the rankings when a university has no position of its own. */
+  rankingNote?: RankingNote;
   applicationDeadlines: ApplicationDeadline[];
   admissionsOverview: UniversityAdmissionsOverview;
   verificationStatus: VerificationStatus;

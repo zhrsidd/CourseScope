@@ -134,7 +134,7 @@ export function rankingIsVerified(ranking: Ranking): boolean {
 }
 
 export function rankLabel(ranking: Ranking | null): string {
-  return ranking ? `#${ranking.rank}` : NOT_AVAILABLE;
+  return ranking ? `#${ranking.rankText ?? ranking.rank}` : NOT_AVAILABLE;
 }
 
 /** "QS 2027" — always shown next to a position. */

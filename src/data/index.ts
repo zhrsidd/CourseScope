@@ -282,6 +282,12 @@ export const dentistryD1Courses: Course[] = [dentD1Birmingham, dentD1Bristol, de
  */
 export const veterinaryV1Courses: Course[] = [vetV1Bristol, vetV1Cambridge, vetV1Edinburgh, vetV1Glasgow, vetV1Liverpool, vetV1Nottingham, vetV1Rvc, vetV1Surrey];
 
+/** Biomedical, Pharmacy and Nursing batch H3: five records verified on 2026-12-07 (research/health-h3.md). */
+export { healthH3Courses };
+
+/** Dentistry and Physiotherapy batch H2: six records verified on 2026-12-07 (research/health-h2.md). */
+export { healthH2Courses };
+
 /** Physiotherapy and Physician Associate batch H1: two records verified on 2026-12-01 (research/health-h1.md). */
 export { healthH1Courses };
 
@@ -323,6 +329,8 @@ const seedRows: Course[] = [
   ...batch12MedicineCourses,
   ...dentistryD1Courses,
   ...veterinaryV1Courses,
+  ...healthH3Courses,
+  ...healthH2Courses,
   ...healthH1Courses,
   ...nursingN1Courses,
   ...biomedicalB1Courses,
@@ -371,6 +379,8 @@ import { pharmacyP1Courses } from './courses.pharm.p1';
 import { biomedicalB1Courses } from './courses.bio.b1';
 import { nursingN1Courses } from './courses.nurse.n1';
 import { healthH1Courses } from './courses.health.h1';
+import { healthH2Courses } from './courses.health.h2';
+import { healthH3Courses } from './courses.health.h3';
 
 const superseded = supersededIds(allCourses);
 
